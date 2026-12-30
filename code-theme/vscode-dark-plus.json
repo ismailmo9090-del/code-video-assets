@@ -1,0 +1,12 @@
+{
+  "background": "#16181D",
+  "panel": "#1E2128",
+  "keyword": "#C586C0",
+  "function": "#DCDCAA",
+  "string": "#CE9178",
+  "number": "#B5CEA8",
+  "comment": "#6A9955",
+  "text": "#D4D4D4",
+  "type": "#4EC9B0",
+  "selection": "#264F78"
+}
