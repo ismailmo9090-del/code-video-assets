@@ -1,4 +1,4 @@
-# B-roll Catalog — 1640 searchable clips
+# B-roll Catalog — 1990 searchable clips
 
 Search by type/keyword. `in_repo_file` clips are already in this folder; others download from the URL at production time and save as `name.mp4`. Licence: Mixkit License.
 
@@ -11,40 +11,30 @@ Search by type/keyword. `in_repo_file` clips are already in this folder; others 
 | a-couple-of-fishermen-on-the-sea-shore-at-dusk | A couple of fishermen on the sea shore at dusk | https://assets.mixkit.co/videos/51499/51499-720.mp4 |
 | a-sailboat-sailing-through-the-blue-sea-aerial-view | A sailboat sailing through the blue sea, aerial view | https://assets.mixkit.co/videos/51478/51478-720.mp4 |
 | abstract-video-of-a-liquid-with-dark-ink-flowing | Abstract video of a liquid with dark ink flowing | https://assets.mixkit.co/videos/44818/44818-720.mp4 |
-| aerial-view-of-sea-waves-crash-at-a-rock | Aerial view of sea waves crash at a rock | https://assets.mixkit.co/videos/51506/51506-720.mp4 |
-| aerial-view-of-the-beautiful-turquoise-waves-crashing-on-the-sand-beac | Aerial view of the beautiful turquoise waves crashing on the sand beach with white umbrellas | https://assets.mixkit.co/videos/51500/51500-720.mp4 |
 | aerial-view-of-waves-hitting-a-small-cliff | Aerial view of waves hitting a small cliff | https://assets.mixkit.co/videos/51455/51455-720.mp4 |
 | black-ink-enter-a-transparent-liquid-medium-with-force-creating-a-mesm | Black ink enter a transparent liquid medium with force creating a mesmerizing spectacle | https://assets.mixkit.co/videos/99921/99921-720.mp4 |
 | blue-crystal-like-light-leak-overlay | Blue crystal-like light leak overlay | https://assets.mixkit.co/videos/47282/47282-720.mp4 |
 | blurred-abstract-cars-lights-at-night-with-bokeh-effect | Blurred abstract cars lights at night with bokeh effect | https://assets.mixkit.co/videos/30/30-720.mp4 |
 | bright-dark-orange-fabric-waving | Bright dark orange fabric waving | https://assets.mixkit.co/videos/40226/40226-720.mp4 |
 | bubbling-water-in-slow-motion | Bubbling water in slow motion | https://assets.mixkit.co/videos/182/182-720.mp4 |
-| depressed-guy-smoking-in-the-dark | Depressed guy smoking in the dark | https://assets.mixkit.co/videos/3925/3925-720.mp4 |
 | dynamic-animation-of-the-head-of-a-screaming-man | Dynamic animation of the head of a screaming man | https://assets.mixkit.co/videos/32645/32645-720.mp4 |
 | fireworks-at-night-sky | Fireworks at night sky | https://assets.mixkit.co/videos/4064/4064-720.mp4 |
-| flock-of-black-birds-flying-in-the-sky-during-sunset | Flock of black birds flying in the sky during sunset | https://assets.mixkit.co/videos/51490/51490-720.mp4 |
-| flying-over-a-green-mangrove-swamp-with-mountain-in-the-distance-and-a | Flying over a green mangrove swamp with mountain in the distance and a clear sky | https://assets.mixkit.co/videos/51501/51501-720.mp4 |
 | flying-over-a-misty-mountain | Flying over a misty mountain | https://assets.mixkit.co/videos/44616/44616-720.mp4 |
 | flying-over-a-relaxing-creek-full-of-rock-on-the-countryside | Flying over a relaxing creek full of rock on the countryside | https://assets.mixkit.co/videos/51585/51585-720.mp4 |
-| foaming-waves-on-the-shore-of-a-beach | Foaming waves on the shore of a beach | https://assets.mixkit.co/videos/51505/51505-720.mp4 |
 | gloomy-forest-full-of-trees-during-a-rainy-afternoon | Gloomy forest full of trees during a rainy afternoon | https://assets.mixkit.co/videos/22729/22729-720.mp4 |
 | grey-smoke-on-a-black-background | Grey smoke on a black background | https://assets.mixkit.co/videos/45298/45298-720.mp4 |
 | hand-of-a-person-in-the-dark-through-colored-lights | Hand of a person in the dark through colored lights | https://assets.mixkit.co/videos/3916/3916-720.mp4 |
 | ice-thawing-on-a-river | Ice thawing on a river | https://assets.mixkit.co/videos/2572/2572-720.mp4 |
 | lots-of-air-bubbles-rising-in-water | Lots of air bubbles rising in water | https://assets.mixkit.co/videos/44766/44766-720.mp4 |
 | multicolored-coral-shot-with-fish-projections | Multicolored coral shot with fish projections | https://assets.mixkit.co/videos/4020/4020-720.mp4 |
-| overhead-view-of-a-rocky-coast-and-waves-crashing | Overhead view of a rocky coast and waves crashing | https://assets.mixkit.co/videos/51502/51502-720.mp4 |
 | pair-of-ice-cubes-falling-into-water | Pair of ice cubes falling into water | https://assets.mixkit.co/videos/44763/44763-720.mp4 |
 | red-wavy-fabric-texture | Red wavy fabric texture | https://assets.mixkit.co/videos/40213/40213-720.mp4 |
-| rice-grains-in-detail | Rice grains in detail | https://assets.mixkit.co/videos/3816/3816-720.mp4 |
 | river-passing-through-a-forest-full-of-trees | River passing through a forest full of trees | https://assets.mixkit.co/videos/51447/51447-720.mp4 |
 | rock-formations-in-the-sea-in-a-view-from-above | Rock formations in the sea in a view from above | https://assets.mixkit.co/videos/44397/44397-720.mp4 |
 | small-cabin-in-the-snow | Small cabin in the snow | https://assets.mixkit.co/videos/2571/2571-720.mp4 |
 | smoke-with-black-background-black-and-white | Smoke with black background - black and white | https://assets.mixkit.co/videos/1966/1966-720.mp4 |
 | snow-overlay-of-snow-falling-softly | Snow overlay of snow falling softly | https://assets.mixkit.co/videos/8468/8468-720.mp4 |
 | sun-flares-seen-under-two-trees | Sun flares seen under two trees | https://assets.mixkit.co/videos/51110/51110-720.mp4 |
-| sunrise-on-a-virgin-pacific-beach | Sunrise on a virgin Pacific beach | https://assets.mixkit.co/videos/51492/51492-720.mp4 |
-| sunset-behind-the-skyline-on-the-beach-over-the-sea | Sunset behind the skyline on the beach over the sea | https://assets.mixkit.co/videos/51445/51445-720.mp4 |
 | sunset-from-a-peaceful-beach | Sunset from a peaceful beach | https://assets.mixkit.co/videos/44496/44496-720.mp4 |
 | sunset-on-a-beach-seen-from-a-terrace | Sunset on a beach seen from a terrace | https://assets.mixkit.co/videos/44500/44500-720.mp4 |
 | sunset-on-a-beach-with-a-palm-tree | Sunset on a beach with a palm tree | https://assets.mixkit.co/videos/44499/44499-720.mp4 |
@@ -58,7 +48,6 @@ Search by type/keyword. `in_repo_file` clips are already in this folder; others 
 | view-from-a-calm-beach-during-a-sunset | View from a calm beach during a sunset | https://assets.mixkit.co/videos/44498/44498-720.mp4 |
 | view-from-a-window-of-the-night-outside | View from a window of the night outside | https://assets.mixkit.co/videos/3978/3978-720.mp4 |
 | view-of-a-window-with-a-curtain | View of a window with a curtain | https://assets.mixkit.co/videos/3977/3977-720.mp4 |
-| water-in-slow-motion-flows-down-the-river-creating-a-foam-and-waves-th | Water in slow motion flows down the river creating a foam and waves through the rocks | https://assets.mixkit.co/videos/51600/51600-720.mp4 |
 | waves-breaking-on-the-shore-of-a-beach | Waves breaking on the shore of a beach | https://assets.mixkit.co/videos/51504/51504-720.mp4 |
 | white-clouds-moving-across-a-clear-blue-sky-quickly | White clouds moving across a clear blue sky quickly | https://assets.mixkit.co/videos/51105/51105-720.mp4 |
 | young-woman-dances-slowly-beneath-neon-lights | Young woman dances slowly beneath neon lights | https://assets.mixkit.co/videos/50438/50438-720.mp4 |
@@ -68,50 +57,90 @@ Search by type/keyword. `in_repo_file` clips are already in this folder; others 
 
 | name | title | download |
 |---|---|---|
+| a-black-and-orange-bug-hemiptera-on-a-green-leaf-closeup | A black and orange bug Hemiptera on a green leaf closeup | https://assets.mixkit.co/videos/1485/1485-720.mp4 |
 | a-couple-of-cats-in-the-snow | A couple of cats in the snow | https://assets.mixkit.co/videos/9949/9949-720.mp4 |
+| a-cute-border-collie-on-the-lying-ground-stands-and-goes-to-the-food-b | A cute border collie on the lying ground stands and goes to the food bowl to eat | https://assets.mixkit.co/videos/50663/50663-720.mp4 |
 | a-herd-of-lions-walking | A herd of lions walking | https://assets.mixkit.co/videos/11054/11054-720.mp4 |
+| a-herd-of-zebras-on-a-dry-savanna | A herd of Zebras on a dry savanna | https://assets.mixkit.co/videos/11326/11326-720.mp4 |
+| a-rancher-and-horse-at-a-ranch | A rancher and horse at a ranch | https://assets.mixkit.co/videos/1132/1132-720.mp4 |
+| a-rancher-brushing-horse-s-hair | A rancher brushing horse's hair | https://assets.mixkit.co/videos/1133/1133-720.mp4 |
 | a-rancher-walks-his-horse | A rancher walks his horse | https://assets.mixkit.co/videos/1155/1155-720.mp4 |
 | a-woman-sits-on-a-couch-and-pets-a-cat | A woman sits on a couch and pets a cat | https://assets.mixkit.co/videos/1536/1536-720.mp4 |
 | a-woman-walks-through-a-park-with-a-dog | A woman walks through a park with a dog | https://assets.mixkit.co/videos/1532/1532-720.mp4 |
+| a-woman-with-her-dog-watching-the-sunset | A woman with her dog watching the sunset | https://assets.mixkit.co/videos/4814/4814-720.mp4 |
+| aerial-view-of-a-muddy-road-with-a-puddle-and-a-cow | Aerial view of a muddy road with a puddle and a cow | https://assets.mixkit.co/videos/2792/2792-720.mp4 |
+| an-intelligent-border-collie-gives-the-paw-to-a-hand | An intelligent border collie gives the paw to a hand | https://assets.mixkit.co/videos/50655/50655-720.mp4 |
 | beautiful-coral-reef-with-exotic-reef-fish | Beautiful coral reef with exotic reef fish | https://assets.mixkit.co/videos/44868/44868-720.mp4 |
 | bee-on-a-flower | Bee on a flower | https://assets.mixkit.co/videos/1000/1000-720.mp4 |
 | beuatiful-white-jellyfish-floating-through-dark-ocean-waters | Beuatiful white jellyfish floating through dark ocean waters | https://assets.mixkit.co/videos/45404/45404-720.mp4 |
+| black-and-orange-tarantula-walking-vertical-shot | Black and orange tarantula walking, vertical shot | https://assets.mixkit.co/videos/1482/1482-720.mp4 |
 | black-cat-in-a-cat-house | Black cat in a cat house | https://assets.mixkit.co/videos/1541/1541-720.mp4 |
 | black-cat-sitting-on-a-white-bed | Black cat sitting on a white bed | https://assets.mixkit.co/videos/1537/1537-720.mp4 |
 | black-cat-with-yellow-eyes | Black cat with yellow eyes | https://assets.mixkit.co/videos/1539/1539-720.mp4 |
 | black-scorpion-walking-closeup | Black scorpion walking closeup | https://assets.mixkit.co/videos/1467/1467-720.mp4 |
+| blue-butterfly-over-white-flowers | Blue butterfly over white flowers | https://assets.mixkit.co/videos/6839/6839-720.mp4 |
+| busy-sea-life-along-a-coral-reef-in-the-tropics | Busy sea life along a coral reef in the tropics | https://assets.mixkit.co/videos/44872/44872-720.mp4 |
 | calves-feeding-in-a-meadow-with-grass | Calves feeding in a meadow with grass | https://assets.mixkit.co/videos/41404/41404-720.mp4 |
+| calves-in-a-meadow-in-an-aerial-shot | Calves in a meadow in an aerial shot | https://assets.mixkit.co/videos/41396/41396-720.mp4 |
 | caravan-of-camels-crossing-the-desert | Caravan of camels crossing the desert | https://assets.mixkit.co/videos/7320/7320-720.mp4 |
+| close-up-of-a-horse-in-a-stable | Close-up of a Horse in a Stable | https://assets.mixkit.co/videos/100643/100643-720.mp4 |
 | close-up-of-a-horse-with-bridle-in-sunlight | Close-up of a horse with bridle in sunlight | https://assets.mixkit.co/videos/100658/100658-720.mp4 |
+| clown-fish-and-sea-anemone-in-the-reef | Clown fish and sea anemone in the reef | https://assets.mixkit.co/videos/7255/7255-720.mp4 |
+| coral-reef-in-the-red-sea-with-moorish-idol-fish-swimming | Coral reef in the Red Sea with Moorish Idol fish swimming | https://assets.mixkit.co/videos/44869/44869-720.mp4 |
+| couple-happily-caressing-their-furry-friend | Couple happily caressing their furry friend | https://assets.mixkit.co/videos/42735/42735-720.mp4 |
+| couple-walking-with-their-dogs-through-a-park | Couple walking with their dogs through a park | https://assets.mixkit.co/videos/10366/10366-720.mp4 |
 | cow-in-a-stable-chewing-its-food | Cow in a stable chewing its food | https://assets.mixkit.co/videos/4721/4721-720.mp4 |
+| crocodile-resting-in-the-swamp | Crocodile resting in the swamp | https://assets.mixkit.co/videos/4120/4120-720.mp4 |
 | dachshund-dog-running-through-a-park-to-reach-its-owner | Dachshund dog running through a park to reach its owner | https://assets.mixkit.co/videos/10365/10365-720.mp4 |
+| dachshund-dog-while-hands-caress-it | Dachshund dog while hands caress it | https://assets.mixkit.co/videos/10361/10361-720.mp4 |
 | dog-catches-a-ball-in-a-river | Dog catches a ball in a river | https://assets.mixkit.co/videos/1494/1494-720.mp4 |
 | dog-catches-a-frisbee-in-mid-air | Dog catches a frisbee in mid-air | https://assets.mixkit.co/videos/1557/1557-720.mp4 |
 | dog-jumping-off-a-log | Dog jumping off a log | https://assets.mixkit.co/videos/1549/1549-720.mp4 |
 | dog-licking-nose | Dog licking nose | https://assets.mixkit.co/videos/1551/1551-720.mp4 |
+| dog-playing-in-slow-motion | Dog playing in slow motion | https://assets.mixkit.co/videos/1211/1211-720.mp4 |
+| dog-runs-to-a-man | Dog runs to a man | https://assets.mixkit.co/videos/1491/1491-720.mp4 |
 | dog-sitting-on-log | Dog sitting on log | https://assets.mixkit.co/videos/1550/1550-720.mp4 |
 | dog-standing-on-a-log | Dog standing on a log | https://assets.mixkit.co/videos/1555/1555-720.mp4 |
+| feet-of-horses-running-on-a-dirt-road | Feet of horses running on a dirt road | https://assets.mixkit.co/videos/14899/14899-720.mp4 |
 | flock-of-seagulls-in-the-sky | Flock of seagulls in the sky | https://assets.mixkit.co/videos/17978/17978-720.mp4 |
 | flocks-of-birds-flying-in-the-sky | Flocks of birds flying in the sky | https://assets.mixkit.co/videos/9782/9782-720.mp4 |
 | french-bulldog-eating-a-treat-in-slow-motion | French bulldog eating a treat in slow motion | https://assets.mixkit.co/videos/1212/1212-720.mp4 |
+| gecko-or-reptile-on-a-trunk-closeup-shot | Gecko or reptile on a trunk closeup shot | https://assets.mixkit.co/videos/1464/1464-720.mp4 |
+| giraffes-and-ostriches-in-the-zoo | Giraffes and ostriches in the zoo | https://assets.mixkit.co/videos/14511/14511-720.mp4 |
 | green-toad-breathing-with-a-dark-background | Green toad breathing with a dark background | https://assets.mixkit.co/videos/1466/1466-720.mp4 |
+| groom-adjusting-a-horse-s-bridle-outdoors | Groom adjusting a horse's bridle outdoors | https://assets.mixkit.co/videos/100662/100662-720.mp4 |
 | group-of-flamingos-on-the-shore-of-a-lake | Group of flamingos on the shore of a lake | https://assets.mixkit.co/videos/4681/4681-720.mp4 |
 | happy-pug-running-across-a-grassy-park | Happy pug running across a grassy park | https://assets.mixkit.co/videos/45843/45843-720.mp4 |
 | hermit-crab-walking-on-the-sand | Hermit crab walking on the sand | https://assets.mixkit.co/videos/1043/1043-720.mp4 |
+| homeless-kittens-eating-on-the-street | Homeless kittens eating on the street | https://assets.mixkit.co/videos/31936/31936-720.mp4 |
+| horse-and-rider-preparing-for-a-ride | Horse and rider preparing for a ride | https://assets.mixkit.co/videos/100660/100660-720.mp4 |
+| horse-being-prepared-in-stable | Horse Being Prepared in Stable | https://assets.mixkit.co/videos/100653/100653-720.mp4 |
 | horse-in-a-stable-close-up | Horse in a stable close-up | https://assets.mixkit.co/videos/100645/100645-720.mp4 |
+| horse-in-saddle-ready-for-riding | Horse in Saddle Ready for Riding | https://assets.mixkit.co/videos/100655/100655-720.mp4 |
+| horse-in-stable-close-up-in-black-and-white | Horse in stable close-up in black and white | https://assets.mixkit.co/videos/100639/100639-720.mp4 |
+| kitten-hiding-outside | Kitten hiding outside | https://assets.mixkit.co/videos/26381/26381-720.mp4 |
+| leopard-gecko-lizard-closeup | Leopard gecko lizard closeup | https://assets.mixkit.co/videos/1469/1469-720.mp4 |
+| lion-head-portrait-in-the-sun | Lion head portrait in the sun | https://assets.mixkit.co/videos/6736/6736-720.mp4 |
+| little-cat-on-a-fence-in-the-gaden | Little cat on a fence in the gaden | https://assets.mixkit.co/videos/33152/33152-720.mp4 |
 | lizard-looking-for-dinner-in-nature | Lizard looking for dinner in nature | https://assets.mixkit.co/videos/1484/1484-720.mp4 |
 | lizard-over-a-trunk-at-nature-closeup | Lizard over a trunk at nature closeup | https://assets.mixkit.co/videos/1473/1473-720.mp4 |
+| orange-gecko-on-a-tree-trunk-closeup-shot | Orange Gecko on a tree trunk closeup shot | https://assets.mixkit.co/videos/1465/1465-720.mp4 |
 | panting-dog | Panting dog | https://assets.mixkit.co/videos/1548/1548-720.mp4 |
 | parrots-on-a-branch-in-a-nature-reserve | Parrots on a branch in a nature reserve | https://assets.mixkit.co/videos/4649/4649-720.mp4 |
+| red-frog-on-a-log | Red frog on a log | https://assets.mixkit.co/videos/1487/1487-720.mp4 |
 | sea-birds-flying-in-slow-motion-over-the-water-as-the-sun-sets | Sea birds flying in slow motion over the water as the sun sets | https://assets.mixkit.co/videos/45581/45581-720.mp4 |
 | seagulls-flying-over-the-sea-tracking-shot | Seagulls flying over the sea, tracking shot | https://assets.mixkit.co/videos/17972/17972-720.mp4 |
+| seagulls-flying-over-the-sky-at-sunset | Seagulls flying over the sky at sunset | https://assets.mixkit.co/videos/9317/9317-720.mp4 |
 | sheep-feeding-in-the-wild | Sheep feeding in the wild | https://assets.mixkit.co/videos/5034/5034-720.mp4 |
 | smiling-dog | Smiling dog | https://assets.mixkit.co/videos/1552/1552-720.mp4 |
 | swans-swimming-on-the-banks-of-a-river | Swans swimming on the banks of a river | https://assets.mixkit.co/videos/4682/4682-720.mp4 |
+| taking-care-of-your-dog-in-the-park | Taking care of your dog in the park | https://assets.mixkit.co/videos/10364/10364-720.mp4 |
 | tree-reflected-in-a-pond | Tree reflected in a pond | https://assets.mixkit.co/videos/1202/1202-720.mp4 |
 | two-puppies-side-by-side | Two puppies side by side | https://assets.mixkit.co/videos/1210/1210-720.mp4 |
 | white-cat-with-blue-eyes | White cat with blue eyes | https://assets.mixkit.co/videos/1545/1545-720.mp4 |
 | white-horse-chewing | White horse chewing | https://assets.mixkit.co/videos/1157/1157-720.mp4 |
+| white-tiger-cubs-playing-in-the-grass | White tiger cubs playing in the grass | https://assets.mixkit.co/videos/7077/7077-720.mp4 |
+| white-tiger-resting-and-yawning | White tiger resting and yawning | https://assets.mixkit.co/videos/6766/6766-720.mp4 |
 | white-blue-eyed-cat | White, blue-eyed cat | https://assets.mixkit.co/videos/1538/1538-720.mp4 |
 | woman-petting-a-cat | Woman petting a cat | https://assets.mixkit.co/videos/1542/1542-720.mp4 |
 | woman-petting-her-dog-on-the-lawn | Woman petting her dog on the lawn | https://assets.mixkit.co/videos/42736/42736-720.mp4 |
@@ -137,7 +166,6 @@ Search by type/keyword. `in_repo_file` clips are already in this folder; others 
 | buildings-under-construction-aerial-view | Buildings under construction, aerial view | https://assets.mixkit.co/videos/4010/4010-720.mp4 |
 | business-man-exposing-graphs | Business man exposing graphs | https://assets.mixkit.co/videos/42648/42648-720.mp4 |
 | business-meeting-in-a-meeting-room | Business meeting in a meeting room | https://assets.mixkit.co/videos/42644/42644-720.mp4 |
-| cargo-ship-full-of-containers | Cargo ship full of containers | https://assets.mixkit.co/videos/4011/4011-720.mp4 |
 | cellphone-under-a-lamp | Cellphone under a lamp | https://assets.mixkit.co/videos/1793/1793-720.mp4 |
 | clockwork-machinery-in-detail | Clockwork machinery in detail | https://assets.mixkit.co/videos/3650/3650-720.mp4 |
 | close-up-of-a-handshake-between-two-colleagues | Close up of a handshake between two colleagues | https://assets.mixkit.co/videos/46755/46755-720.mp4 |
@@ -224,13 +252,20 @@ Search by type/keyword. `in_repo_file` clips are already in this folder; others 
 | avenue-of-a-big-city-at-night-from-the-heights | Avenue of a big city at night from the heights | https://assets.mixkit.co/videos/49876/49876-720.mp4 |
 | big-city-at-night-from-an-aerial-shot | Big city at night from an aerial shot | https://assets.mixkit.co/videos/49878/49878-720.mp4 |
 | blonde-woman-driving-on-road | Blonde woman driving on road | https://assets.mixkit.co/videos/4521/4521-720.mp4 |
+| cars-turning-in-a-curve-in-a-snowy-forest | Cars turning in a curve in a snowy forest | https://assets.mixkit.co/videos/3316/3316-720.mp4 |
+| center-of-the-street-in-times-square | Center of the street in Times Square | https://assets.mixkit.co/videos/4443/4443-720.mp4 |
+| city-traffic-at-night | City traffic at night | https://assets.mixkit.co/videos/1151/1151-720.mp4 |
 | curve-on-a-snowy-forest-road | Curve on a snowy forest road | https://assets.mixkit.co/videos/3317/3317-720.mp4 |
 | highway-in-the-middle-of-a-mountain-range | Highway in the middle of a mountain range | https://assets.mixkit.co/videos/4633/4633-720.mp4 |
+| huge-city-with-a-river-in-an-aerial-view-at-dusk | Huge city with a river in an aerial view at dusk | https://assets.mixkit.co/videos/49871/49871-720.mp4 |
 | luxury-white-sports-car-in-the-highway-at-sunset | Luxury white sports car in the highway at sunset | https://assets.mixkit.co/videos/35540/35540-720.mp4 |
 | old-street-at-night | Old street at night | https://assets.mixkit.co/videos/3456/3456-720.mp4 |
+| ride-through-the-streets-of-london | Ride through the streets of London | https://assets.mixkit.co/videos/4263/4263-720.mp4 |
 | side-by-side-aerial-view-of-a-city-at-night | Side by side aerial view of a city at night | https://assets.mixkit.co/videos/49846/49846-720.mp4 |
 | snowing-on-the-streets-of-canada | Snowing on the streets of Canada | https://assets.mixkit.co/videos/3323/3323-720.mp4 |
+| speedometer-of-an-accelerating-car | Speedometer of an accelerating car | https://assets.mixkit.co/videos/2675/2675-720.mp4 |
 | sunset-through-a-car-side-mirror | Sunset Through A Car Side Mirror | https://assets.mixkit.co/videos/100228/100228-720.mp4 |
+| suspended-bridge-with-traffic | Suspended bridge with traffic | https://assets.mixkit.co/videos/40/40-720.mp4 |
 | time-lapse-of-traffic-at-night | Time lapse of traffic at night | https://assets.mixkit.co/videos/4240/4240-720.mp4 |
 | timelapse-of-a-car-driving-through-the-city-at-night | Timelapse of a car driving through the city at night | https://assets.mixkit.co/videos/50990/50990-720.mp4 |
 | timelapse-of-a-drive-through-the-city-streets-at-night | Timelapse of a drive through the city streets at night | https://assets.mixkit.co/videos/50989/50989-720.mp4 |
@@ -238,6 +273,7 @@ Search by type/keyword. `in_repo_file` clips are already in this folder; others 
 | times-square-during-a-sunny-day | Times Square during a sunny day | https://assets.mixkit.co/videos/4442/4442-720.mp4 |
 | top-view-of-the-traffic-around-a-roundabout-at-night | Top view of the traffic around a roundabout at night | https://assets.mixkit.co/videos/50998/50998-720.mp4 |
 | traffic-in-an-underground-tunnel | Traffic in an underground tunnel | https://assets.mixkit.co/videos/4067/4067-720.mp4 |
+| traffic-light-directing-traffic | Traffic light directing traffic | https://assets.mixkit.co/videos/4272/4272-720.mp4 |
 | trailers-on-a-foggy-road | Trailers on a foggy road | https://assets.mixkit.co/videos/1919/1919-720.mp4 |
 | two-avenues-with-many-cars-traveling-at-night | Two avenues with many cars traveling at night | https://assets.mixkit.co/videos/34562/34562-720.mp4 |
 | two-cars-followed-each-other-on-the-road-at-sunset | Two cars followed each other on the road at sunset | https://assets.mixkit.co/videos/50134/50134-720.mp4 |
@@ -274,7 +310,6 @@ Search by type/keyword. `in_repo_file` clips are already in this folder; others 
 | football-stadium-aerial-shot | Football stadium aerial shot | https://assets.mixkit.co/videos/4262/4262-720.mp4 |
 | girl-listens-to-music-and-dances-happily | Girl listens to music and dances happily | https://assets.mixkit.co/videos/4856/4856-720.mp4 |
 | hands-of-a-person-searching-a-map-on-his-cell-phone | Hands of a person searching a map on his cell phone | https://assets.mixkit.co/videos/21605/21605-720.mp4 |
-| huge-city-with-a-river-in-an-aerial-view-at-dusk | Huge city with a river in an aerial view at dusk | https://assets.mixkit.co/videos/49871/49871-720.mp4 |
 | man-stands-in-the-shadows | Man stands in the shadows | https://assets.mixkit.co/videos/402/402-720.mp4 |
 | movement-in-a-city-at-night-in-an-aerial-shot | Movement in a city at night in an aerial shot | https://assets.mixkit.co/videos/42343/42343-720.mp4 |
 | narrow-and-old-alley-in-venice | Narrow and old alley in Venice | https://assets.mixkit.co/videos/4600/4600-720.mp4 |
@@ -308,9 +343,7 @@ Search by type/keyword. `in_repo_file` clips are already in this folder; others 
 | sunset-from-a-pine-forest | Sunset from a pine forest | https://assets.mixkit.co/videos/3394/3394-720.mp4 |
 | sunset-in-the-distance-walking-through-the-city | Sunset in the distance walking through the city | https://assets.mixkit.co/videos/40741/40741-720.mp4 |
 | sunset-over-train-tracks | Sunset over train tracks | https://assets.mixkit.co/videos/1594/1594-720.mp4 |
-| suspended-bridge-with-traffic | Suspended bridge with traffic | https://assets.mixkit.co/videos/40/40-720.mp4 |
 | talented-dancers-in-a-street-choreography | Talented dancers in a street choreography | https://assets.mixkit.co/videos/51297/51297-720.mp4 |
-| talented-urban-woman-dancing-at-night-on-a-basketball-court | Talented urban woman dancing at night on a basketball court | https://assets.mixkit.co/videos/51314/51314-720.mp4 |
 | tall-building-full-of-windows-at-dusk | Tall building full of windows at dusk | https://assets.mixkit.co/videos/40653/40653-720.mp4 |
 | the-eiffel-tower-and-the-buildings-near-it | The Eiffel Tower and the buildings near it | https://assets.mixkit.co/videos/4145/4145-720.mp4 |
 | timelapse-of-a-drive-through-the-city-night-from-the-perspective-of-th | Timelapse of a drive through the city night from the perspective of the tire | https://assets.mixkit.co/videos/50988/50988-720.mp4 |
@@ -496,24 +529,37 @@ Search by type/keyword. `in_repo_file` clips are already in this folder; others 
 |---|---|---|
 | 3d-rendering-of-planet-earth-rotating-in-space | 3D rendering of planet earth rotating in space | https://assets.mixkit.co/videos/34314/34314-720.mp4 |
 | ancient-map-of-the-world-in-the-dark-lit-by-candlelight | Ancient map of the world in the dark lit by candlelight | https://assets.mixkit.co/videos/21612/21612-720.mp4 |
+| astronaut-in-a-space-suit-floating-slowly-through-space-above-earth | Astronaut in a space suit floating slowly through space above Earth | https://assets.mixkit.co/videos/45204/45204-720.mp4 |
 | bare-trees-on-a-blue-sunny-day | Bare trees on a blue sunny day | https://assets.mixkit.co/videos/45636/45636-720.mp4 |
+| brazil-fan-watching-a-world-cup-match | Brazil fan watching a World Cup match | https://assets.mixkit.co/videos/44599/44599-720.mp4 |
+| canoes-on-the-lake | Canoes on the lake | https://assets.mixkit.co/videos/4314/4314-720.mp4 |
 | forest-floor-covered-in-autumn-leaves | Forest floor covered in autumn leaves | https://assets.mixkit.co/videos/45620/45620-720.mp4 |
 | four-international-friends-watching-the-world-cup | Four international friends watching the world cup | https://assets.mixkit.co/videos/44601/44601-720.mp4 |
+| friends-from-different-countries-celebrating-a-goal | Friends from different countries celebrating a goal | https://assets.mixkit.co/videos/44602/44602-720.mp4 |
 | futuristic-landscape-animation | Futuristic landscape animation | https://assets.mixkit.co/videos/99544/99544-720.mp4 |
 | hand-turning-a-luminous-earth-globe-in-the-dark | Hand turning a luminous earth globe in the dark | https://assets.mixkit.co/videos/21607/21607-720.mp4 |
 | landscape-of-a-mountain-range | Landscape of a mountain range | https://assets.mixkit.co/videos/4366/4366-720.mp4 |
 | matterhorn-mountain-landscape | Matterhorn Mountain Landscape | https://assets.mixkit.co/videos/4281/4281-720.mp4 |
 | milky-way-seen-at-night | Milky way seen at night | https://assets.mixkit.co/videos/4148/4148-720.mp4 |
 | night-sky-in-a-desert | Night sky in a desert | https://assets.mixkit.co/videos/46061/46061-720.mp4 |
+| observing-with-a-magnifying-glass-on-a-map-of-manhattan | Observing with a magnifying glass on a map of Manhattan | https://assets.mixkit.co/videos/21610/21610-720.mp4 |
 | part-of-planet-earth-rotating-rapidly-in-space | Part of planet earth rotating rapidly in space | https://assets.mixkit.co/videos/34352/34352-720.mp4 |
+| people-sitting-on-the-street-reviewing-a-map-together | People sitting on the street reviewing a map together | https://assets.mixkit.co/videos/21622/21622-720.mp4 |
 | person-watering-a-small-plant-by-hand | Person watering a small plant by hand | https://assets.mixkit.co/videos/33422/33422-720.mp4 |
 | point-of-view-from-a-bus-passenger-seat-roading-in-a-highway | Point of view from a bus passenger seat roading in a highway | https://assets.mixkit.co/videos/4394/4394-720.mp4 |
+| putting-thumbtacks-on-a-world-map-board | Putting thumbtacks on a world map board | https://assets.mixkit.co/videos/21623/21623-720.mp4 |
 | rocky-mounds-near-the-seashore | Rocky mounds near the seashore | https://assets.mixkit.co/videos/4266/4266-720.mp4 |
 | satellite-shot-of-planet-earth | Satellite shot of Planet Earth | https://assets.mixkit.co/videos/45032/45032-720.mp4 |
 | satellite-view-of-an-angry-hurricane-growing | Satellite view of an angry hurricane growing | https://assets.mixkit.co/videos/44981/44981-720.mp4 |
 | satellite-view-of-india | Satellite view of India | https://assets.mixkit.co/videos/46148/46148-720.mp4 |
+| small-seedlings-sprouting-new-shoots | Small seedlings sprouting new shoots | https://assets.mixkit.co/videos/46091/46091-720.mp4 |
 | sun-setting-over-a-garden | Sun setting over a garden | https://assets.mixkit.co/videos/4205/4205-720.mp4 |
+| sunlight-filtered-though-tall-green-grass | Sunlight filtered though tall green grass | https://assets.mixkit.co/videos/9111/9111-720.mp4 |
+| two-friends-walking-through-a-park-while-looking-at-a-map | Two friends walking through a park while looking at a map | https://assets.mixkit.co/videos/21615/21615-720.mp4 |
+| unrolling-a-world-map-on-a-table | Unrolling a world map on a table | https://assets.mixkit.co/videos/21626/21626-720.mp4 |
 | watering-plants-in-a-garden | Watering plants in a garden | https://assets.mixkit.co/videos/4776/4776-720.mp4 |
+| wind-turbine-spinning-creating-clean-green-energy | Wind turbine spinning creating clean green energy | https://assets.mixkit.co/videos/45625/45625-720.mp4 |
+| world-map-pan-shot | World map, pan shot | https://assets.mixkit.co/videos/21618/21618-720.mp4 |
 
 ## education
 
@@ -527,12 +573,8 @@ Search by type/keyword. `in_repo_file` clips are already in this folder; others 
 | analyzing-equations-written-on-a-blackboard | Analyzing equations written on a blackboard | https://assets.mixkit.co/videos/4616/4616-720.mp4 |
 | bookcase-of-a-library-seen-in-detail | Bookcase of a library seen in detail | https://assets.mixkit.co/videos/21586/21586-720.mp4 |
 | boy-walking-happily-down-the-street-with-headphones | Boy walking happily down the street with headphones | https://assets.mixkit.co/videos/4889/4889-720.mp4 |
-| children-and-her-teacher-learning-didactically | Children and her teacher learning didactically | https://assets.mixkit.co/videos/36046/36046-720.mp4 |
 | classroom-with-children-raising-their-hands | Classroom with children raising their hands | https://assets.mixkit.co/videos/35954/35954-720.mp4 |
 | concentrated-boy-studying-at-home | Concentrated boy studying at home | https://assets.mixkit.co/videos/4761/4761-720.mp4 |
-| father-and-son-reading-a-book-together | Father and son reading a book together | https://assets.mixkit.co/videos/4542/4542-720.mp4 |
-| father-and-son-throwing-rocks-at-the-lake | Father and son throwing rocks at the lake | https://assets.mixkit.co/videos/23050/23050-720.mp4 |
-| father-and-son-with-a-didactic-toy | Father and son with a didactic toy | https://assets.mixkit.co/videos/4553/4553-720.mp4 |
 | father-teaches-daughter-bike-riding-in-the-forest | Father teaches daughter bike riding in the forest | https://assets.mixkit.co/videos/50094/50094-720.mp4 |
 | focus-on-a-stack-of-books-in-a-library | Focus on a stack of books in a library | https://assets.mixkit.co/videos/21597/21597-720.mp4 |
 | frustrated-student-at-his-school-studying-his-notes | Frustrated student at his school studying his notes | https://assets.mixkit.co/videos/28321/28321-720.mp4 |
@@ -544,12 +586,9 @@ Search by type/keyword. `in_repo_file` clips are already in this folder; others 
 | little-girl-doing-her-math-homework | Little girl doing her math homework | https://assets.mixkit.co/videos/4789/4789-720.mp4 |
 | lonely-library-seen-carefully-and-in-detail | Lonely library seen carefully and in detail | https://assets.mixkit.co/videos/21591/21591-720.mp4 |
 | mom-comforting-his-crying-girl | Mom comforting his crying girl | https://assets.mixkit.co/videos/28856/28856-720.mp4 |
-| mother-and-child-playing-with-learning-blocks | Mother and child playing with learning blocks | https://assets.mixkit.co/videos/26229/26229-720.mp4 |
 | mother-and-daughter-lying-down-reading-bedtime-stories | Mother and daughter lying down reading bedtime stories | https://assets.mixkit.co/videos/10401/10401-720.mp4 |
 | mother-and-daughter-reading-a-book-before-bed | Mother and daughter reading a book before bed | https://assets.mixkit.co/videos/10388/10388-720.mp4 |
-| mother-helps-her-daughter-study | Mother helps her daughter study | https://assets.mixkit.co/videos/4790/4790-720.mp4 |
 | pages-of-a-book-moving-in-the-wind | Pages of a book moving in the wind | https://assets.mixkit.co/videos/25185/25185-720.mp4 |
-| putting-thumbtacks-on-a-world-map-board | Putting thumbtacks on a world map board | https://assets.mixkit.co/videos/21623/21623-720.mp4 |
 | reverse-tour-of-a-library-full-of-books | Reverse tour of a library full of books | https://assets.mixkit.co/videos/21595/21595-720.mp4 |
 | school-of-fish-swimming | School of fish swimming | https://assets.mixkit.co/videos/4291/4291-720.mp4 |
 | scientist-student-solving-formulas-on-a-blackboard | Scientist student solving formulas on a blackboard | https://assets.mixkit.co/videos/4619/4619-720.mp4 |
@@ -570,33 +609,135 @@ Search by type/keyword. `in_repo_file` clips are already in this folder; others 
 | young-students-copying-the-blackboard-in-a-classroom | Young students copying the blackboard in a classroom | https://assets.mixkit.co/videos/28315/28315-720.mp4 |
 | young-teacher-teaching-complicated-equations | Young teacher teaching complicated equations | https://assets.mixkit.co/videos/4623/4623-720.mp4 |
 
+## family
+
+| name | title | download |
+|---|---|---|
+| a-family-at-the-sunset-on-the-seashore | A family at the sunset on the seashore | https://assets.mixkit.co/videos/26716/26716-720.mp4 |
+| bored-kids-playing-chess | Bored kids playing chess | https://assets.mixkit.co/videos/4762/4762-720.mp4 |
+| child-blowing-on-a-huge-dandelion-with-her-parents | Child blowing on a huge dandelion with her parents | https://assets.mixkit.co/videos/46049/46049-720.mp4 |
+| decorated-with-spheres-a-christmas-tree | Decorated with spheres a Christmas tree | https://assets.mixkit.co/videos/44572/44572-720.mp4 |
+| elegant-table-served-for-christmas-dinner | Elegant table served for christmas dinner | https://assets.mixkit.co/videos/42150/42150-720.mp4 |
+| elegant-table-with-people-eating-at-christmas-dinner | Elegant table with people eating at christmas dinner | https://assets.mixkit.co/videos/42151/42151-720.mp4 |
+| family-feeding-birds-at-sunset | Family feeding birds at sunset | https://assets.mixkit.co/videos/9299/9299-720.mp4 |
+| family-making-a-video-call-on-smartphone | Family making a video call on smartphone | https://assets.mixkit.co/videos/4523/4523-720.mp4 |
+| family-playing-with-a-dog-in-the-garden | Family playing with a dog in the garden | https://assets.mixkit.co/videos/23072/23072-720.mp4 |
+| family-taking-a-group-photo-in-the-garden | Family taking a group photo in the garden | https://assets.mixkit.co/videos/23095/23095-720.mp4 |
+| family-walking-in-the-park-full-shot | Family walking in the park, full shot | https://assets.mixkit.co/videos/33729/33729-720.mp4 |
+| family-walking-together-at-sunset | Family walking together at sunset | https://assets.mixkit.co/videos/6213/6213-720.mp4 |
+| family-watching-the-tv-in-the-bedroom | Family watching the TV in the bedroom | https://assets.mixkit.co/videos/23248/23248-720.mp4 |
+| father-and-daughter-sharing-a-loving-moment | Father and daughter sharing a loving moment | https://assets.mixkit.co/videos/43324/43324-720.mp4 |
+| father-and-son-reading-a-book-together | Father and son reading a book together | https://assets.mixkit.co/videos/4542/4542-720.mp4 |
+| father-and-son-throwing-rocks-at-the-lake | Father and son throwing rocks at the lake | https://assets.mixkit.co/videos/23050/23050-720.mp4 |
+| father-hugging-his-daughter | Father hugging his daughter | https://assets.mixkit.co/videos/43323/43323-720.mp4 |
+| friends-sitting-at-a-table-setting-for-christmas-dinner | Friends sitting at a table setting for christmas dinner | https://assets.mixkit.co/videos/42138/42138-720.mp4 |
+| friends-toasting-at-christmas-dinner | Friends toasting at christmas dinner | https://assets.mixkit.co/videos/42143/42143-720.mp4 |
+| happy-family-enjoying-a-delicious-dinner | Happy family enjoying a delicious dinner | https://assets.mixkit.co/videos/45977/45977-720.mp4 |
+| loving-mother-and-daughter | Loving mother and daughter | https://assets.mixkit.co/videos/40349/40349-720.mp4 |
+| loving-mother-holding-and-lulling-her-baby | Loving mother holding and lulling her baby | https://assets.mixkit.co/videos/49970/49970-720.mp4 |
+| man-serving-thanksgiving-turkey-for-family | Man Serving Thanksgiving Turkey for Family | https://assets.mixkit.co/videos/24240/24240-720.mp4 |
+| mother-and-daughter-read-a-book-together-in-a-park | Mother and daughter read a book together in a park | https://assets.mixkit.co/videos/4874/4874-720.mp4 |
+| mother-and-son-playing-in-their-room | Mother and son playing in their room | https://assets.mixkit.co/videos/49944/49944-720.mp4 |
+| mother-helps-her-daughter-study | Mother helps her daughter study | https://assets.mixkit.co/videos/4790/4790-720.mp4 |
+| mother-playing-with-her-baby-who-is-crawling-on-the-floor | Mother playing with her baby who is crawling on the floor | https://assets.mixkit.co/videos/49952/49952-720.mp4 |
+| pan-shot-of-christmas-dinner-on-a-table | Pan shot of Christmas dinner on a table | https://assets.mixkit.co/videos/42148/42148-720.mp4 |
+| parents-playing-with-their-little-son-in-the-park | Parents playing with their little son in the park | https://assets.mixkit.co/videos/33784/33784-720.mp4 |
+| three-generations-walking-together-at-sunset | Three generations walking together at sunset | https://assets.mixkit.co/videos/6472/6472-720.mp4 |
+| toast-during-a-christmas-dinner | Toast during a Christmas dinner | https://assets.mixkit.co/videos/42141/42141-720.mp4 |
+| very-excited-little-girl-opening-a-christmas-gift-with-her-mother | Very excited little girl opening a Christmas gift with her mother | https://assets.mixkit.co/videos/39744/39744-720.mp4 |
+| young-family-walking-on-a-road-at-the-hill | Young family walking on a road at the hill | https://assets.mixkit.co/videos/18258/18258-720.mp4 |
+
+## fashion
+
+| name | title | download |
+|---|---|---|
+| a-woman-walking-through-a-vintage-house-corridor | A woman walking through a vintage house corridor | https://assets.mixkit.co/videos/41512/41512-720.mp4 |
+| a-young-model-with-her-eyes-shut-gets-her-eyelid-makeup-by-a-skilled-m | A young model with her eyes shut gets her eyelid makeup by a skilled makeup artist in a softly lit studio | https://assets.mixkit.co/videos/52055/52055-720.mp4 |
+| creative-studio-for-a-fashion-shoot-with-a-photographer-and-model | Creative studio for a fashion shoot with a photographer and model | https://assets.mixkit.co/videos/50639/50639-720.mp4 |
+| elegant-man-in-suit-checks-the-time-on-his-luxurious-watch | Elegant man in suit checks the time on his luxurious watch | https://assets.mixkit.co/videos/28888/28888-720.mp4 |
+| feet-in-high-heels-of-a-woman-walking-down-steps | Feet in high heels of a woman walking down steps | https://assets.mixkit.co/videos/35987/35987-720.mp4 |
+| friends-laughing-on-a-bus | Friends laughing on a bus | https://assets.mixkit.co/videos/42583/42583-720.mp4 |
+| girl-walking-through-a-park-with-an-umbrella-in-the-rain | Girl walking through a park with an umbrella in the rain | https://assets.mixkit.co/videos/18219/18219-720.mp4 |
+| hand-selecting-through-clothes | Hand selecting through clothes | https://assets.mixkit.co/videos/23327/23327-720.mp4 |
+| inside-a-bus-with-a-few-people | Inside a bus with a few people | https://assets.mixkit.co/videos/42570/42570-720.mp4 |
+| model-turns-to-pose-as-a-photographer-takes-photos-in-a-studio | Model turns to pose as a photographer takes photos in a studio | https://assets.mixkit.co/videos/50641/50641-720.mp4 |
+| stylish-woman-getting-out-of-a-camaro-in-a-parking-lot | Stylish woman getting out of a Camaro in a parking lot | https://assets.mixkit.co/videos/44554/44554-720.mp4 |
+| the-face-of-a-female-model-smoking-a-cigarette | The face of a female model smoking a cigarette | https://assets.mixkit.co/videos/44558/44558-720.mp4 |
+| urban-girl-through-the-window-of-a-bus | Urban girl through the window of a bus | https://assets.mixkit.co/videos/42584/42584-720.mp4 |
+| winter-fashion-cold-looking-woman-concept-video | Winter fashion cold looking woman, concept video | https://assets.mixkit.co/videos/39874/39874-720.mp4 |
+| woman-applying-mascara-in-her-eyes | Woman applying mascara in her eyes | https://assets.mixkit.co/videos/367/367-720.mp4 |
+| woman-getting-ready-in-the-rearview-mirror-of-a-car | Woman getting ready in the rearview mirror of a car | https://assets.mixkit.co/videos/44551/44551-720.mp4 |
+| woman-modeling-a-short-black-dress | Woman modeling a short black dress | https://assets.mixkit.co/videos/805/805-720.mp4 |
+| young-woman-browsing-at-clothes-in-a-store | Young woman browsing at clothes in a store | https://assets.mixkit.co/videos/49381/49381-720.mp4 |
+| young-woman-dancing-and-spinning-in-a-dark-studio | Young woman dancing and spinning in a dark studio | https://assets.mixkit.co/videos/39881/39881-720.mp4 |
+| young-woman-in-a-park-opening-her-umbrella-to-cover-herself-from-the-r | Young woman in a park opening her umbrella to cover herself from the rain | https://assets.mixkit.co/videos/18218/18218-720.mp4 |
+
 ## food
 
 | name | title | download |
 |---|---|---|
 | a-man-slices-a-tomato | A man slices a tomato | https://assets.mixkit.co/videos/40534/40534-720.mp4 |
+| a-pastry-chef-slicing-a-loaf-into-pieces | A pastry chef slicing a loaf into pieces | https://assets.mixkit.co/videos/43039/43039-720.mp4 |
+| baker-preparing-flour-for-dough-or-pizza | Baker preparing flour for dough or pizza | https://assets.mixkit.co/videos/42568/42568-720.mp4 |
+| beating-the-eggs-for-breakfast | Beating the eggs for breakfast | https://assets.mixkit.co/videos/42906/42906-720.mp4 |
+| burger-being-prepared-with-french-fries | Burger being prepared with french fries | https://assets.mixkit.co/videos/3533/3533-720.mp4 |
 | chef-cooking-on-a-large-grill | Chef cooking on a large grill | https://assets.mixkit.co/videos/4678/4678-720.mp4 |
+| chef-in-black-suit-cooking-with-fire | Chef in black suit cooking with fire | https://assets.mixkit.co/videos/4118/4118-720.mp4 |
+| chef-puts-the-pizza-in-the-oven | Chef puts the pizza in the oven | https://assets.mixkit.co/videos/42480/42480-720.mp4 |
+| chef-shaping-a-pizza | Chef shaping a pizza | https://assets.mixkit.co/videos/42469/42469-720.mp4 |
 | close-up-shot-of-a-pepperoni-pizza | Close up shot of a pepperoni pizza | https://assets.mixkit.co/videos/44001/44001-720.mp4 |
+| close-up-shot-of-the-inside-of-a-mixer-when-mixing-dough | Close up shot of the inside of a mixer when mixing dough | https://assets.mixkit.co/videos/50037/50037-720.mp4 |
 | coffee-beans-falling-on-a-layer-of-more-beans | Coffee beans falling on a layer of more beans | https://assets.mixkit.co/videos/4982/4982-720.mp4 |
+| coffee-beans-texture | Coffee beans texture | https://assets.mixkit.co/videos/42944/42944-720.mp4 |
+| cook-mixing-flour-for-a-dough | Cook mixing flour for a dough | https://assets.mixkit.co/videos/42464/42464-720.mp4 |
+| cook-preparing-something-in-a-pan | Cook preparing something in a pan | https://assets.mixkit.co/videos/43059/43059-720.mp4 |
 | cooking-meat-balls-in-sauce | Cooking meat balls in sauce | https://assets.mixkit.co/videos/3806/3806-720.mp4 |
+| couple-having-breakfast-cereal-and-see-their-cell-phones | Couple having breakfast cereal and see their cell phones | https://assets.mixkit.co/videos/4857/4857-720.mp4 |
+| cracking-eggs-in-a-bowl | Cracking eggs in a bowl | https://assets.mixkit.co/videos/43011/43011-720.mp4 |
+| cutting-a-little-chocolate-cake | Cutting a little chocolate cake | https://assets.mixkit.co/videos/41120/41120-720.mp4 |
+| cutting-a-sandwich-in-half-for-a-healthy-lunch | Cutting a sandwich in half for a healthy lunch | https://assets.mixkit.co/videos/26094/26094-720.mp4 |
 | demonstration-video-of-a-steaming-cup-of-coffee | Demonstration video of a steaming cup of coffee | https://assets.mixkit.co/videos/43935/43935-720.mp4 |
+| detailed-view-of-a-healthy-salad | Detailed view of a healthy salad | https://assets.mixkit.co/videos/40531/40531-720.mp4 |
 | eating-salad-with-a-fork | Eating salad with a fork | https://assets.mixkit.co/videos/40521/40521-720.mp4 |
+| experienced-baker-forming-a-dough | Experienced baker forming a dough | https://assets.mixkit.co/videos/42466/42466-720.mp4 |
 | fresh-sliced-fruit-placed-on-a-table | Fresh sliced fruit placed on a table | https://assets.mixkit.co/videos/10419/10419-720.mp4 |
 | fresh-vegetables-on-a-wooden-board-close-up-view | Fresh vegetables on a wooden board close up view | https://assets.mixkit.co/videos/10420/10420-720.mp4 |
+| frying-diced-bacon-in-a-skillet | Frying diced bacon in a skillet | https://assets.mixkit.co/videos/43063/43063-720.mp4 |
 | hands-of-a-baker-kneading-a-dough | Hands of a baker kneading a dough | https://assets.mixkit.co/videos/42467/42467-720.mp4 |
+| hands-splitting-a-croissant-in-half | Hands splitting a croissant in half | https://assets.mixkit.co/videos/3082/3082-720.mp4 |
+| hot-oven-baking-pizzas | Hot oven baking pizzas | https://assets.mixkit.co/videos/42481/42481-720.mp4 |
 | interior-view-of-a-spacious-modern-kitchen | Interior view of a spacious modern kitchen | https://assets.mixkit.co/videos/43033/43033-720.mp4 |
 | man-eating-a-hamburger | Man eating a hamburger | https://assets.mixkit.co/videos/372/372-720.mp4 |
+| man-eats-watching-television-on-a-rainy-night | Man eats watching television on a rainy night | https://assets.mixkit.co/videos/26091/26091-720.mp4 |
 | pizza-while-someone-takes-a-slice | Pizza while someone takes a slice | https://assets.mixkit.co/videos/42487/42487-720.mp4 |
+| placing-a-plate-of-spaghetti-bolognese-on-a-table | Placing a plate of spaghetti bolognese on a table | https://assets.mixkit.co/videos/12166/12166-720.mp4 |
 | pouring-coffee-in-a-cup | Pouring coffee in a cup | https://assets.mixkit.co/videos/43941/43941-720.mp4 |
+| pov-inside-a-fridge | POV inside a fridge | https://assets.mixkit.co/videos/40518/40518-720.mp4 |
 | preparing-a-bowl-with-yogurt-and-fruit | Preparing a bowl with yogurt and fruit | https://assets.mixkit.co/videos/43925/43925-720.mp4 |
+| preparing-a-breakfast-of-yogurt-with-fruit-and-granola | Preparing a breakfast of yogurt with fruit and granola | https://assets.mixkit.co/videos/43912/43912-720.mp4 |
+| preparing-a-slice-of-bread-with-avocado-and-vegetables | Preparing a slice of bread with avocado and vegetables | https://assets.mixkit.co/videos/43922/43922-720.mp4 |
+| putting-pepperoni-on-a-pizza | Putting pepperoni on a pizza | https://assets.mixkit.co/videos/42477/42477-720.mp4 |
+| putting-sauce-on-pizza-dough | Putting sauce on pizza dough | https://assets.mixkit.co/videos/42473/42473-720.mp4 |
+| red-berries-served-in-a-bowl-on-a-wooden-table | Red berries served in a bowl on a wooden table | https://assets.mixkit.co/videos/10427/10427-720.mp4 |
+| rice-grains-in-detail | Rice grains in detail | https://assets.mixkit.co/videos/3816/3816-720.mp4 |
 | rinsing-strawberries-apples-and-grapes-holding-hands | Rinsing strawberries, apples and grapes holding hands | https://assets.mixkit.co/videos/10434/10434-720.mp4 |
+| roasted-coffee-beans-in-a-grinder | Roasted coffee beans in a grinder | https://assets.mixkit.co/videos/4987/4987-720.mp4 |
 | rotating-bowl-with-fruit-on-a-white-background | Rotating bowl with fruit on a white background | https://assets.mixkit.co/videos/10424/10424-720.mp4 |
 | serving-juice-in-a-glass-with-some-oranges-on-a-white-background | Serving juice in a glass with some oranges on a white background | https://assets.mixkit.co/videos/10428/10428-720.mp4 |
 | serving-parmesan-cheese-in-spaghetti-bolognese-close-up-engraving | Serving Parmesan cheese in spaghetti bolognese close up engraving | https://assets.mixkit.co/videos/12171/12171-720.mp4 |
+| spreading-cheese-on-a-pizza | Spreading cheese on a pizza | https://assets.mixkit.co/videos/42475/42475-720.mp4 |
+| storing-a-pot-in-a-fridge-viewed-from-the-inside | Storing a pot in a fridge viewed from the inside | https://assets.mixkit.co/videos/10337/10337-720.mp4 |
+| tomatoes-and-broccoli-in-a-greengrocer | Tomatoes and broccoli in a greengrocer | https://assets.mixkit.co/videos/4653/4653-720.mp4 |
 | top-view-of-a-woman-slicing-vegetables | Top view of a woman slicing vegetables | https://assets.mixkit.co/videos/40524/40524-720.mp4 |
 | vegetables-into-the-pan-in-slow-motion | Vegetables into the pan in slow motion | https://assets.mixkit.co/videos/49231/49231-720.mp4 |
 | waiter-serving-meat-stew-in-a-restaurant | Waiter serving meat stew in a restaurant | https://assets.mixkit.co/videos/4672/4672-720.mp4 |
+| washing-a-lettuce-in-the-kitchen | Washing a lettuce in the kitchen | https://assets.mixkit.co/videos/40522/40522-720.mp4 |
+| woman-cutting-slices-of-sliced-bread | Woman cutting slices of sliced bread | https://assets.mixkit.co/videos/43903/43903-720.mp4 |
+| woman-drinks-water-from-her-glass-during-her-meal | Woman drinks water from her glass during her meal | https://assets.mixkit.co/videos/26097/26097-720.mp4 |
 | woman-flipping-her-egg-omelet | Woman flipping her egg omelet | https://assets.mixkit.co/videos/42910/42910-720.mp4 |
+| woman-picking-up-groceries-after-shopping | Woman picking up groceries after shopping | https://assets.mixkit.co/videos/40176/40176-720.mp4 |
+| woman-preparing-her-lunch-in-the-morning | Woman preparing her lunch in the morning | https://assets.mixkit.co/videos/42908/42908-720.mp4 |
+| woman-serving-eggs-in-a-pan-for-breakfast | Woman serving eggs in a pan for breakfast | https://assets.mixkit.co/videos/42909/42909-720.mp4 |
 
 ## futuristic
 
@@ -740,26 +881,102 @@ Search by type/keyword. `in_repo_file` clips are already in this folder; others 
 
 | name | title | download |
 |---|---|---|
+| a-smartphone-is-recording-a-brunette-woman-applying-skincare-products | A smartphone is recording a brunette woman applying skincare products | https://assets.mixkit.co/videos/50406/50406-720.mp4 |
+| a-woman-rubs-with-her-fingers-a-moisturizing-skincare-product-on-her-f | A woman rubs with her fingers a moisturizing skincare product on her forehead | https://assets.mixkit.co/videos/50427/50427-720.mp4 |
+| a-woman-shows-how-to-use-a-moisturizing-skincare-product-in-front-of-a | A woman shows how to use a moisturizing skincare product in front of a recording smartphone | https://assets.mixkit.co/videos/50417/50417-720.mp4 |
 | a-young-woman-applies-skincare-moisturizing-cream-on-her-face | A young woman applies skincare moisturizing cream on her face | https://assets.mixkit.co/videos/50426/50426-720.mp4 |
 | a-young-woman-delicately-applies-a-beauty-face-cream-to-her-face | A young woman delicately applies a beauty face cream to her face | https://assets.mixkit.co/videos/51185/51185-720.mp4 |
+| a-young-woman-gently-cleans-her-face-with-a-cotton-pad | A young woman gently cleans her face with a cotton pad | https://assets.mixkit.co/videos/51183/51183-720.mp4 |
+| a-young-woman-gently-places-a-beauty-paper-facemask | A young woman gently places a beauty paper facemask | https://assets.mixkit.co/videos/51186/51186-720.mp4 |
+| a-young-woman-gently-rubs-cream-on-her-face-in-front-of-the-mirror | A young woman gently rubs cream on her face in front of the mirror | https://assets.mixkit.co/videos/51177/51177-720.mp4 |
+| a-young-woman-prepares-the-smartphone-lighting-to-do-a-skincare-video | A young woman prepares the smartphone lighting to do a skincare video | https://assets.mixkit.co/videos/50405/50405-720.mp4 |
+| a-young-woman-standing-in-front-of-the-bathroom-mirror-applies-a-moist | A young woman standing in front of the bathroom mirror applies a moisturizing foam to her skin face | https://assets.mixkit.co/videos/51178/51178-720.mp4 |
+| a-young-woman-takes-care-of-her-skin-by-gently-applying-eye-bag-cream | A young woman takes care of her skin by gently applying eye bag cream | https://assets.mixkit.co/videos/51172/51172-720.mp4 |
+| a-young-woman-using-skincare-cream-product-on-her-face | A young woman using skincare cream product on her face | https://assets.mixkit.co/videos/50422/50422-720.mp4 |
+| a-young-woman-with-a-towel-robe-applying-skincare-product-on-her-face | A young woman with a towel robe applying skincare product on her face | https://assets.mixkit.co/videos/51187/51187-720.mp4 |
+| a-young-woman-wrapped-in-a-towel-robe-sprays-micellar-water-on-her-del | A young woman wrapped in a towel robe sprays micellar water on her delicate face as part of her skincare morning routine | https://assets.mixkit.co/videos/51169/51169-720.mp4 |
+| adult-woman-looking-in-the-mirror | Adult woman looking in the mirror | https://assets.mixkit.co/videos/4573/4573-720.mp4 |
+| bacteria-under-microscope | Bacteria under microscope | https://assets.mixkit.co/videos/3775/3775-720.mp4 |
 | capsule-packing-machine-in-a-factory | Capsule packing machine in a factory | https://assets.mixkit.co/videos/4750/4750-720.mp4 |
 | capsules-and-tablets-spinning-presentation | Capsules and tablets spinning, presentation | https://assets.mixkit.co/videos/34273/34273-720.mp4 |
+| cell-wall-seen-under-an-electron-microscope | Cell wall seen under an electron microscope | https://assets.mixkit.co/videos/3965/3965-720.mp4 |
 | cellular-environment-under-a-microscope | Cellular environment under a microscope | https://assets.mixkit.co/videos/3968/3968-720.mp4 |
+| checking-dental-x-ray | Checking dental x-ray | https://assets.mixkit.co/videos/12147/12147-720.mp4 |
+| checking-dental-x-rays | Checking dental x-rays | https://assets.mixkit.co/videos/12140/12140-720.mp4 |
 | clinic-staff-at-a-hospital-reception | Clinic staff at a hospital reception | https://assets.mixkit.co/videos/4766/4766-720.mp4 |
+| coffee-beans | Coffee beans | https://assets.mixkit.co/videos/235/235-720.mp4 |
+| dentist-and-his-assistant-working-with-a-patient | Dentist and his assistant working with a patient | https://assets.mixkit.co/videos/12139/12139-720.mp4 |
+| dentist-checking-teeth | Dentist checking teeth | https://assets.mixkit.co/videos/12146/12146-720.mp4 |
+| dentist-explaining-a-denture-to-his-patient | Dentist explaining a denture to his patient | https://assets.mixkit.co/videos/12137/12137-720.mp4 |
+| doctor-at-home-consultation | Doctor at home consultation | https://assets.mixkit.co/videos/4582/4582-720.mp4 |
 | doctor-looking-at-an-x-ray-of-the-skull | Doctor looking at an x-ray of the skull | https://assets.mixkit.co/videos/17625/17625-720.mp4 |
 | doctor-talking-to-his-patient-in-hospital | Doctor talking to his patient in hospital | https://assets.mixkit.co/videos/29933/29933-720.mp4 |
 | doctor-wearing-mask-and-gloves-for-protection | Doctor wearing mask and gloves for protection | https://assets.mixkit.co/videos/4745/4745-720.mp4 |
 | doctor-writing-on-medical-record | Doctor writing on medical record | https://assets.mixkit.co/videos/17603/17603-720.mp4 |
+| explaining-how-to-brush-your-teeth | Explaining how to brush your teeth | https://assets.mixkit.co/videos/12150/12150-720.mp4 |
+| face-of-a-woman-meditating-on-a-sunny-beach | Face of a woman meditating on a sunny beach | https://assets.mixkit.co/videos/44522/44522-720.mp4 |
+| female-doctor-listening-to-a-baby-with-a-stethoscope | Female doctor listening to a baby with a stethoscope | https://assets.mixkit.co/videos/4753/4753-720.mp4 |
+| female-doctor-talking-on-a-video-call | Female doctor talking on a video call | https://assets.mixkit.co/videos/4833/4833-720.mp4 |
 | female-doctor-visiting-a-sick-girl | Female doctor visiting a sick girl | https://assets.mixkit.co/videos/4554/4554-720.mp4 |
 | female-scientist-observing-through-a-microscope | Female scientist observing through a microscope | https://assets.mixkit.co/videos/4773/4773-720.mp4 |
 | grocery-store-products-on-shelves | Grocery store products on shelves | https://assets.mixkit.co/videos/6102/6102-720.mp4 |
+| hands-selecting-and-packaging-handmade-soaps | Hands selecting and packaging handmade soaps | https://assets.mixkit.co/videos/2812/2812-720.mp4 |
 | heartbeat-on-a-monitor | Heartbeat on a monitor | https://assets.mixkit.co/videos/49226/49226-720.mp4 |
+| honey-dipper-coming-out-of-a-glass-vase-with-honey | Honey dipper coming out of a glass vase with honey | https://assets.mixkit.co/videos/2801/2801-720.mp4 |
+| honey-dipper-with-honey | Honey dipper with honey | https://assets.mixkit.co/videos/2802/2802-720.mp4 |
+| in-front-of-the-bathroom-mirror-a-young-woman-delicately-applies-a-ric | In front of the bathroom mirror, a young woman delicately applies a rich blend of skincare products to her face | https://assets.mixkit.co/videos/51181/51181-720.mp4 |
+| man-washing-his-hands-with-soap-detailed-view | Man washing his hands with soap, detailed view | https://assets.mixkit.co/videos/5321/5321-720.mp4 |
+| man-washing-his-hands-close-up | Man washing his hands, close up | https://assets.mixkit.co/videos/18199/18199-720.mp4 |
+| masseur-giving-a-massage-in-a-spa | Masseur giving a massage in a spa | https://assets.mixkit.co/videos/4744/4744-720.mp4 |
+| mother-attending-to-her-sick-daughter | Mother attending to her sick daughter | https://assets.mixkit.co/videos/4563/4563-720.mp4 |
+| muscular-man-doing-pull-ups-on-a-bar | Muscular man doing pull-ups on a bar | https://assets.mixkit.co/videos/44410/44410-720.mp4 |
 | nurse-talks-with-woman-laying-in-hospital-bed | Nurse talks with woman laying in hospital bed | https://assets.mixkit.co/videos/5568/5568-720.mp4 |
+| nutritionist-in-a-kitchen-consultation | Nutritionist in a kitchen consultation | https://assets.mixkit.co/videos/4575/4575-720.mp4 |
+| patient-arriving-at-dental-office | Patient arriving at dental office | https://assets.mixkit.co/videos/12141/12141-720.mp4 |
+| petri-blood-cells | Petri blood cells | https://assets.mixkit.co/videos/3951/3951-720.mp4 |
+| pill-machine-detail-view | Pill machine, detail view | https://assets.mixkit.co/videos/4730/4730-720.mp4 |
 | platelets-and-red-blood-cells-in-the-blood-stream | Platelets and red blood cells in the blood stream | https://assets.mixkit.co/videos/31563/31563-720.mp4 |
 | scientist-adjusting-equipment-in-a-laboratory | Scientist adjusting equipment in a laboratory | https://assets.mixkit.co/videos/4765/4765-720.mp4 |
 | scientist-in-a-laboratory-preparing-a-sample | Scientist in a laboratory preparing a sample | https://assets.mixkit.co/videos/4767/4767-720.mp4 |
 | scientist-wearing-masks-and-gloves-in-a-laboratory | Scientist wearing masks and gloves in a laboratory | https://assets.mixkit.co/videos/4707/4707-720.mp4 |
+| smartphone-with-a-light-ring-recording-a-young-woman-wearing-a-paper-s | Smartphone with a light ring recording a young woman wearing a paper sheet face mask | https://assets.mixkit.co/videos/50410/50410-720.mp4 |
 | therapist-in-his-office-talking-to-the-camera | Therapist in his office talking to the camera | https://assets.mixkit.co/videos/4834/4834-720.mp4 |
+| viruses-absorbing-cells | Viruses absorbing cells | https://assets.mixkit.co/videos/3957/3957-720.mp4 |
+| viruses-and-bacteria | Viruses and bacteria | https://assets.mixkit.co/videos/3955/3955-720.mp4 |
+| wheelchair-walking-alone-on-the-sidewalk | Wheelchair walking alone on the sidewalk | https://assets.mixkit.co/videos/4618/4618-720.mp4 |
+| woman-looking-into-the-scope-of-a-microscope | Woman looking into the scope of a microscope | https://assets.mixkit.co/videos/4712/4712-720.mp4 |
+| woman-washing-her-hair-while-taking-a-bath | Woman washing her hair while taking a bath | https://assets.mixkit.co/videos/42915/42915-720.mp4 |
+| yoga-practice-between-three-people | Yoga practice between three people | https://assets.mixkit.co/videos/43737/43737-720.mp4 |
+| young-doctor-listening-through-his-stethoscope | Young doctor listening through his stethoscope | https://assets.mixkit.co/videos/4795/4795-720.mp4 |
+
+## kids
+
+| name | title | download |
+|---|---|---|
+| a-sad-boy-sitting-on-the-swings | A sad boy sitting on the swings | https://assets.mixkit.co/videos/13725/13725-720.mp4 |
+| boy-behind-the-window | Boy behind the window | https://assets.mixkit.co/videos/23319/23319-720.mp4 |
+| child-on-a-swing-in-a-playground | Child on a swing in a playground | https://assets.mixkit.co/videos/46511/46511-720.mp4 |
+| children-and-her-teacher-learning-didactically | Children and her teacher learning didactically | https://assets.mixkit.co/videos/36046/36046-720.mp4 |
+| father-and-son-playing-piggyback | Father and son playing piggyback | https://assets.mixkit.co/videos/4527/4527-720.mp4 |
+| father-and-son-with-a-didactic-toy | Father and son with a didactic toy | https://assets.mixkit.co/videos/4553/4553-720.mp4 |
+| frightened-girl-hiding-beside-a-bed | Frightened girl hiding beside a bed | https://assets.mixkit.co/videos/4502/4502-720.mp4 |
+| girl-putting-together-a-figure-with-legos | Girl putting together a figure with legos | https://assets.mixkit.co/videos/42182/42182-720.mp4 |
+| girls-playing-with-dog-in-the-park | Girls playing with dog in the park | https://assets.mixkit.co/videos/25007/25007-720.mp4 |
+| little-boy-and-girl-running-through-the-grass-on-a-sunny-day | Little boy and girl running through the grass on a sunny day | https://assets.mixkit.co/videos/48169/48169-720.mp4 |
+| little-girl-crying | Little girl crying | https://assets.mixkit.co/videos/4543/4543-720.mp4 |
+| little-girl-playing-with-her-dad | Little girl playing with her dad | https://assets.mixkit.co/videos/43325/43325-720.mp4 |
+| little-girl-playing-with-her-legos | Little girl playing with her legos | https://assets.mixkit.co/videos/42196/42196-720.mp4 |
+| lonely-boy-on-a-park-bench | Lonely boy on a park bench | https://assets.mixkit.co/videos/4720/4720-720.mp4 |
+| mother-and-child-playing-with-learning-blocks | Mother and child playing with learning blocks | https://assets.mixkit.co/videos/26229/26229-720.mp4 |
+| mother-and-daughter-playing-with-lego-bricks | Mother and daughter playing with Lego bricks | https://assets.mixkit.co/videos/42167/42167-720.mp4 |
+| mother-comforts-sad-child | Mother comforts sad child | https://assets.mixkit.co/videos/5883/5883-720.mp4 |
+| people-skiing-on-the-snow | People skiing on the snow | https://assets.mixkit.co/videos/3346/3346-720.mp4 |
+| quiet-child-looking-at-the-camera | Quiet child looking at the camera | https://assets.mixkit.co/videos/46705/46705-720.mp4 |
+| sad-boy-looking-at-the-camera | Sad boy looking at the camera | https://assets.mixkit.co/videos/46713/46713-720.mp4 |
+| sad-girl-sitting-away-from-her-brothers | Sad girl sitting away from her brothers | https://assets.mixkit.co/videos/21677/21677-720.mp4 |
+| three-kids-running-in-a-wooden-pier | Three kids running in a wooden pier | https://assets.mixkit.co/videos/48264/48264-720.mp4 |
+| unhappy-child-sitting-in-the-corner | Unhappy child sitting in the corner | https://assets.mixkit.co/videos/5927/5927-720.mp4 |
+| woman-with-her-little-daughter-walking-on-the-sidewalk | Woman with her little daughter walking on the sidewalk | https://assets.mixkit.co/videos/8717/8717-720.mp4 |
 
 ## laptop
 
@@ -799,7 +1016,6 @@ Search by type/keyword. `in_repo_file` clips are already in this folder; others 
 | co-workers-sharing-ideas-during-a-workshop | Co-workers sharing ideas during a workshop | https://assets.mixkit.co/videos/48712/48712-720.mp4 |
 | couple-on-a-date-with-coffee-laughing-happy | Couple on a date with coffee laughing happy | https://assets.mixkit.co/videos/13763/13763-720.mp4 |
 | coworkers-working-in-a-project-in-a-meeting | Coworkers working in a project in a meeting | https://assets.mixkit.co/videos/33407/33407-720.mp4 |
-| female-doctor-talking-on-a-video-call | Female doctor talking on a video call | https://assets.mixkit.co/videos/4833/4833-720.mp4 |
 | group-of-friends-making-a-toast-with-wine | Group of friends making a toast with wine | https://assets.mixkit.co/videos/42718/42718-720.mp4 |
 | hands-in-a-handshake-with-a-person-in-a-suit-in-the-background | Hands in a handshake with a person in a suit in the background | https://assets.mixkit.co/videos/30004/30004-720.mp4 |
 | man-in-a-suit-giving-a-firm-handshake | Man in a suit giving a firm handshake | https://assets.mixkit.co/videos/30016/30016-720.mp4 |
@@ -889,7 +1105,11 @@ Search by type/keyword. `in_repo_file` clips are already in this folder; others 
 
 | name | title | download |
 |---|---|---|
+| a-long-haired-woman-singing-on-stage | A long-haired woman singing on stage | https://assets.mixkit.co/videos/478/478-720.mp4 |
 | audience-at-a-concert | Audience at a concert | https://assets.mixkit.co/videos/4269/4269-720.mp4 |
+| close-up-of-a-dj-playing-music-at-nightclub | Close up of a DJ playing music at nightclub | https://assets.mixkit.co/videos/836/836-720.mp4 |
+| close-view-of-a-musician-playing-a-spanish-guitar | Close view of a musician playing a Spanish guitar | https://assets.mixkit.co/videos/44161/44161-720.mp4 |
+| close-up-view-of-the-hands-of-a-dj-using-a-console | Close-up view of the hands of a DJ using a console | https://assets.mixkit.co/videos/42418/42418-720.mp4 |
 | couple-dancing-in-nightclub | Couple dancing in nightclub | https://assets.mixkit.co/videos/303/303-720.mp4 |
 | couple-dancing-together-at-a-nightclub | Couple dancing together at a nightclub | https://assets.mixkit.co/videos/337/337-720.mp4 |
 | couple-on-the-dance-floor-having-fun | Couple on the dance floor having fun | https://assets.mixkit.co/videos/344/344-720.mp4 |
@@ -900,13 +1120,20 @@ Search by type/keyword. `in_repo_file` clips are already in this folder; others 
 | drummer-s-hands-using-wooden-drumsticks | Drummer's hands using wooden drumsticks | https://assets.mixkit.co/videos/472/472-720.mp4 |
 | five-young-people-dancing-a-choreography-in-the-street | Five young people dancing a choreography in the street | https://assets.mixkit.co/videos/51295/51295-720.mp4 |
 | full-shot-of-a-group-of-friends-dancing | Full shot of a group of friends dancing | https://assets.mixkit.co/videos/40356/40356-720.mp4 |
+| funny-group-of-friends-dancing-at-a-party | Funny group of friends dancing at a party | https://assets.mixkit.co/videos/46874/46874-720.mp4 |
 | girl-dancing-at-a-nightclub | Girl dancing at a nightclub | https://assets.mixkit.co/videos/350/350-720.mp4 |
+| girl-dancing-in-nightclub | Girl dancing in nightclub | https://assets.mixkit.co/videos/302/302-720.mp4 |
 | girl-dancing-with-her-earphones-on-a-green-background | Girl dancing with her earphones on a green background | https://assets.mixkit.co/videos/28306/28306-720.mp4 |
+| girl-dancing-with-her-headphones-while-taking-a-walk | Girl dancing with her headphones while taking a walk | https://assets.mixkit.co/videos/4823/4823-720.mp4 |
 | girl-using-her-cell-phone-at-night | Girl using her cell phone at night | https://assets.mixkit.co/videos/43385/43385-720.mp4 |
 | group-of-hip-hop-dancers | Group of hip hop dancers | https://assets.mixkit.co/videos/40369/40369-720.mp4 |
+| guitarist-playing-an-electric-guitar-on-stage | Guitarist playing an electric guitar on stage | https://assets.mixkit.co/videos/475/475-720.mp4 |
+| guitarist-playing-on-stage | Guitarist playing on stage | https://assets.mixkit.co/videos/486/486-720.mp4 |
 | hands-of-a-dj-turning-knobs-on-a-turntable | Hands of a DJ turning knobs on a turntable | https://assets.mixkit.co/videos/42421/42421-720.mp4 |
+| hands-of-a-skillful-musician-playing-a-wooden-piano | Hands of a skillful musician playing a wooden piano | https://assets.mixkit.co/videos/50330/50330-720.mp4 |
 | hands-of-a-talented-pianist-playing-on-a-blue-background | Hands of a talented pianist playing on a blue background | https://assets.mixkit.co/videos/44147/44147-720.mp4 |
 | man-breakdancing | Man breakdancing | https://assets.mixkit.co/videos/452/452-720.mp4 |
+| microphone-viewed-closely | Microphone viewed closely | https://assets.mixkit.co/videos/2850/2850-720.mp4 |
 | musician-playing-drums-on-stage | Musician playing drums on stage | https://assets.mixkit.co/videos/427/427-720.mp4 |
 | old-turntable | Old turntable | https://assets.mixkit.co/videos/5035/5035-720.mp4 |
 | party-between-friends-dancing-and-having-fun | Party between friends dancing and having fun | https://assets.mixkit.co/videos/46893/46893-720.mp4 |
@@ -914,10 +1141,13 @@ Search by type/keyword. `in_repo_file` clips are already in this folder; others 
 | popping-dancer-wearing-a-mask-with-neon-lights | Popping dancer wearing a mask with neon lights | https://assets.mixkit.co/videos/3613/3613-720.mp4 |
 | retro-audio-tape-recorder-in-motion | Retro audio tape recorder in motion | https://assets.mixkit.co/videos/424/424-720.mp4 |
 | sad-girl-looking-out-the-window | Sad girl looking out the window | https://assets.mixkit.co/videos/4511/4511-720.mp4 |
+| silhouette-of-a-dancer-in-a-performance-on-a-colorful-background | Silhouette of a dancer in a performance on a colorful background | https://assets.mixkit.co/videos/51283/51283-720.mp4 |
 | silhouette-of-a-dancer-on-a-red-background | Silhouette of a dancer on a red background | https://assets.mixkit.co/videos/51757/51757-720.mp4 |
 | silhouette-of-a-girl-dancing-at-a-nightclub | Silhouette of a girl dancing at a nightclub | https://assets.mixkit.co/videos/348/348-720.mp4 |
 | silhouette-of-a-man-playing-the-piano-in-the-dark | Silhouette of a man playing the piano in the dark | https://assets.mixkit.co/videos/33936/33936-720.mp4 |
 | skillful-guitarist-playing-a-black-guitar | Skillful guitarist playing a black guitar | https://assets.mixkit.co/videos/42824/42824-720.mp4 |
+| talented-urban-woman-dancing-at-night-on-a-basketball-court | Talented urban woman dancing at night on a basketball court | https://assets.mixkit.co/videos/51314/51314-720.mp4 |
+| two-djs-mixing-music-at-a-club | Two DJs mixing music at a club | https://assets.mixkit.co/videos/833/833-720.mp4 |
 | vinyl-record-spinning-on-a-turntable | Vinyl record spinning on a turntable | https://assets.mixkit.co/videos/5036/5036-720.mp4 |
 | woman-dancing-alone-in-the-club | Woman dancing alone in the club | https://assets.mixkit.co/videos/332/332-720.mp4 |
 | woman-takes-her-headphones-to-listen-to-music | Woman takes her headphones to listen to music | https://assets.mixkit.co/videos/51134/51134-720.mp4 |
@@ -933,13 +1163,10 @@ Search by type/keyword. `in_repo_file` clips are already in this folder; others 
 | aerial-shot-of-a-river-in-nature | Aerial shot of a river in nature | https://assets.mixkit.co/videos/43607/43607-720.mp4 |
 | aerial-shot-of-a-small-rocky-island | Aerial shot of a small rocky island | https://assets.mixkit.co/videos/44391/44391-720.mp4 |
 | aerial-tour-above-a-cloud-forest | Aerial tour above a cloud forest | https://assets.mixkit.co/videos/28341/28341-720.mp4 |
-| aerial-view-of-a-large-river | Aerial view of a large river | https://assets.mixkit.co/videos/43605/43605-720.mp4 |
-| beautiful-aerial-shot-of-beach-shore | Beautiful aerial shot of beach shore | https://assets.mixkit.co/videos/1085/1085-720.mp4 |
 | beautiful-sunrise-landscape | Beautiful sunrise landscape | https://assets.mixkit.co/videos/1944/1944-720.mp4 |
 | blue-sky-background-as-the-clouds-travel-blown-by-the-wind | Blue sky background as the clouds travel blown by the wind | https://assets.mixkit.co/videos/26108/26108-720.mp4 |
 | blue-sky-with-clouds-moving-with-the-wind | Blue sky with clouds moving with the wind | https://assets.mixkit.co/videos/26112/26112-720.mp4 |
 | branches-swaying-in-the-wind | Branches swaying in the wind | https://assets.mixkit.co/videos/95/95-720.mp4 |
-| cascading-waterfall-with-lush-greenery | Cascading waterfall with lush greenery | https://assets.mixkit.co/videos/100176/100176-720.mp4 |
 | curvy-road-on-a-tree-covered-hill | Curvy road on a tree covered hill | https://assets.mixkit.co/videos/41537/41537-720.mp4 |
 | defocused-view-of-the-sunset-reflection-in-the-sea | Defocused view of the sunset reflection in the sea | https://assets.mixkit.co/videos/34363/34363-720.mp4 |
 | drops-of-water-falling-in-a-puddle | Drops of water falling in a puddle | https://assets.mixkit.co/videos/2208/2208-720.mp4 |
@@ -953,23 +1180,19 @@ Search by type/keyword. `in_repo_file` clips are already in this folder; others 
 | flying-over-the-sea-during-sunset | Flying over the sea during sunset | https://assets.mixkit.co/videos/44370/44370-720.mp4 |
 | flying-over-tree-covered-mountains | Flying over tree-covered mountains | https://assets.mixkit.co/videos/41545/41545-720.mp4 |
 | forest-covered-by-mist-at-sunrise-from-the-heights | Forest covered by mist at sunrise from the heights | https://assets.mixkit.co/videos/28339/28339-720.mp4 |
-| forest-stream-in-the-sunlight | Forest stream in the sunlight | https://assets.mixkit.co/videos/529/529-720.mp4 |
 | gigantic-field-of-sunflowers-on-a-sunny-day | Gigantic field of sunflowers on a sunny day | https://assets.mixkit.co/videos/4881/4881-720.mp4 |
 | green-vailed-chameleon-seen-from-one-side | Green vailed chameleon seen from one side | https://assets.mixkit.co/videos/1489/1489-720.mp4 |
 | hands-of-a-bride-with-the-ring-and-her-bouquet | Hands of a bride with the ring and her bouquet | https://assets.mixkit.co/videos/5223/5223-720.mp4 |
 | huge-forest-with-mountains-in-the-distance-in-an-aerial-view | Huge forest with mountains in the distance in an aerial view | https://assets.mixkit.co/videos/51791/51791-720.mp4 |
 | huge-trees-in-a-large-green-forest | Huge trees in a large green forest | https://assets.mixkit.co/videos/5040/5040-720.mp4 |
-| lake-surrounded-by-dry-grass-in-the-savanna | Lake surrounded by dry grass in the savanna | https://assets.mixkit.co/videos/5030/5030-720.mp4 |
 | looking-out-the-window-of-a-passenger-train | Looking out the window of a passenger train | https://assets.mixkit.co/videos/3026/3026-720.mp4 |
 | loving-couple-sitting-on-the-shore-of-a-lake-outdoors | Loving couple sitting on the shore of a lake outdoors | https://assets.mixkit.co/videos/41581/41581-720.mp4 |
 | macaw-parrot-feeding-on-a-branch | Macaw parrot feeding on a branch | https://assets.mixkit.co/videos/4669/4669-720.mp4 |
 | meadow-covered-with-grass-and-trees-in-the-blazing-sun | Meadow covered with grass and trees in the blazing sun | https://assets.mixkit.co/videos/40657/40657-720.mp4 |
 | muddy-stream-flowing-through-a-lush-forest | Muddy stream flowing through a lush forest | https://assets.mixkit.co/videos/100351/100351-720.mp4 |
 | natural-seashore-landscape | Natural seashore landscape | https://assets.mixkit.co/videos/1082/1082-720.mp4 |
-| ocean-waves-bursting-on-the-shore-of-the-coast | Ocean waves bursting on the shore of the coast | https://assets.mixkit.co/videos/4078/4078-720.mp4 |
 | path-in-the-middle-of-a-forest-surrounded-by-many-trees | Path in the middle of a forest, surrounded by many trees | https://assets.mixkit.co/videos/41573/41573-720.mp4 |
 | pink-flowers-wave-in-the-breeze | Pink flowers wave in the breeze | https://assets.mixkit.co/videos/1168/1168-720.mp4 |
-| rain-falling-on-the-water-of-a-lake-seen-up-close | Rain falling on the water of a lake seen up close | https://assets.mixkit.co/videos/18312/18312-720.mp4 |
 | rain-in-the-wild | Rain in the wild | https://assets.mixkit.co/videos/2717/2717-720.mp4 |
 | raining-in-a-cloud-forest-full-of-tall-trees | Raining in a cloud forest full of tall trees | https://assets.mixkit.co/videos/22728/22728-720.mp4 |
 | rays-of-the-sun-passing-through-the-branches-of-a-tree | Rays of the sun passing through the branches of a tree | https://assets.mixkit.co/videos/51106/51106-720.mp4 |
@@ -995,17 +1218,11 @@ Search by type/keyword. `in_repo_file` clips are already in this folder; others 
 | very-close-shot-of-the-leaves-of-a-tree-wet-with-rain | Very close shot of the leaves of a tree wet with rain | https://assets.mixkit.co/videos/18310/18310-720.mp4 |
 | view-of-a-park-while-a-girl-runs-across | View of a park while a girl runs across | https://assets.mixkit.co/videos/4831/4831-720.mp4 |
 | view-of-the-ocean-from-the-top-of-a-peninsula | View of the ocean from the top of a peninsula | https://assets.mixkit.co/videos/42498/42498-720.mp4 |
-| water-crashes-among-rocks | Water crashes among rocks | https://assets.mixkit.co/videos/570/570-720.mp4 |
-| water-falling-over-stones | Water falling over stones | https://assets.mixkit.co/videos/2186/2186-720.mp4 |
 | waterfall-amidst-lush-green-hills | Waterfall amidst lush green hills | https://assets.mixkit.co/videos/100173/100173-720.mp4 |
-| waterfall-landscape | Waterfall landscape | https://assets.mixkit.co/videos/572/572-720.mp4 |
-| watering-a-flower-pot | Watering a flower pot | https://assets.mixkit.co/videos/1780/1780-720.mp4 |
-| waves-in-the-water | Waves in the water | https://assets.mixkit.co/videos/1164/1164-720.mp4 |
 | waves-of-the-sea-arriving-at-a-beach | Waves of the sea arriving at a beach | https://assets.mixkit.co/videos/44482/44482-720.mp4 |
 | weeds-waving-in-the-breeze | Weeds waving in the breeze | https://assets.mixkit.co/videos/1178/1178-720.mp4 |
 | white-clouds-moving-across-a-clear-blue-sky | White clouds moving across a clear blue sky | https://assets.mixkit.co/videos/51102/51102-720.mp4 |
 | white-flowers-in-the-breeze | White flowers in the breeze | https://assets.mixkit.co/videos/1187/1187-720.mp4 |
-| white-sand-beach-background | White sand beach background | https://assets.mixkit.co/videos/1564/1564-720.mp4 |
 | yellow-northern-lights-in-norway | Yellow northern lights in Norway | https://assets.mixkit.co/videos/4036/4036-720.mp4 |
 
 ## network
@@ -1056,39 +1273,56 @@ Search by type/keyword. `in_repo_file` clips are already in this folder; others 
 |---|---|---|
 | a-busy-elegant-bar | A busy elegant bar | https://assets.mixkit.co/videos/4043/4043-720.mp4 |
 | a-pair-of-employees-working-in-a-call-center | A pair of employees working in a call center | https://assets.mixkit.co/videos/4603/4603-720.mp4 |
+| a-person-sowing-a-seed | A person sowing a seed | https://assets.mixkit.co/videos/2851/2851-720.mp4 |
 | a-waiter-serves-coffee-to-a-customer | A waiter serves coffee to a customer | https://assets.mixkit.co/videos/205/205-720.mp4 |
+| airport-runway | Airport runway | https://assets.mixkit.co/videos/4389/4389-720.mp4 |
 | antiques-and-second-hand-market | Antiques and second-hand market | https://assets.mixkit.co/videos/4147/4147-720.mp4 |
 | audience-of-a-music-festival | Audience of a music festival | https://assets.mixkit.co/videos/4185/4185-720.mp4 |
 | backlit-woman-walking-at-sunset | Backlit woman walking at sunset | https://assets.mixkit.co/videos/4629/4629-720.mp4 |
 | blonde-woman-reading-a-book | Blonde woman reading a book | https://assets.mixkit.co/videos/4948/4948-720.mp4 |
 | busy-street-in-the-city | Busy street in the city | https://assets.mixkit.co/videos/4000/4000-720.mp4 |
 | cheerful-young-people-giving-each-other-a-group-hug | Cheerful young people giving each other a group hug | https://assets.mixkit.co/videos/4709/4709-720.mp4 |
+| chess-board-during-a-game | Chess board during a game | https://assets.mixkit.co/videos/5339/5339-720.mp4 |
 | children-playing-with-a-dancing-fountain | Children playing with a dancing fountain | https://assets.mixkit.co/videos/3469/3469-720.mp4 |
+| close-view-to-the-limit-of-a-mountain-summit | Close view to the limit of a mountain summit | https://assets.mixkit.co/videos/3354/3354-720.mp4 |
 | commuters-at-new-york-s-grand-central-station | Commuters at New York's grand central station | https://assets.mixkit.co/videos/4180/4180-720.mp4 |
+| couple-sitting-watching-a-photo-album | Couple sitting watching a photo album | https://assets.mixkit.co/videos/4656/4656-720.mp4 |
+| couple-walking-in-the-forest | Couple walking in the forest | https://assets.mixkit.co/videos/43148/43148-720.mp4 |
 | crowds-of-people-cross-a-street-junction | Crowds of people cross a street junction | https://assets.mixkit.co/videos/4401/4401-720.mp4 |
 | customers-in-a-minimalist-style-restaurant | Customers in a minimalist style restaurant | https://assets.mixkit.co/videos/4385/4385-720.mp4 |
 | cute-old-couple-in-a-park | Cute old couple in a park | https://assets.mixkit.co/videos/4764/4764-720.mp4 |
 | dashboard-of-a-car | Dashboard of a car | https://assets.mixkit.co/videos/72/72-720.mp4 |
+| depressed-guy-smoking-in-the-dark | Depressed guy smoking in the dark | https://assets.mixkit.co/videos/3925/3925-720.mp4 |
 | dj-playing-music-on-stage | DJ playing music on stage | https://assets.mixkit.co/videos/4026/4026-720.mp4 |
 | doctor-walking-down-a-hospital-hallway | Doctor walking down a hospital hallway | https://assets.mixkit.co/videos/4779/4779-720.mp4 |
 | family-walking-together-in-nature | Family walking together in nature | https://assets.mixkit.co/videos/39767/39767-720.mp4 |
+| feet-of-a-couple-of-people-walking-in-a-park | Feet of a couple of people walking in a park | https://assets.mixkit.co/videos/32616/32616-720.mp4 |
 | fireworks-illuminating-the-beach-sky | Fireworks illuminating the beach sky | https://assets.mixkit.co/videos/4157/4157-720.mp4 |
 | fisheye-lens-shot-of-the-subway-arriving | Fisheye lens shot of the subway arriving | https://assets.mixkit.co/videos/4449/4449-720.mp4 |
 | footsteps-of-a-young-man-walking-down-the-street | Footsteps of a young man walking down the street | https://assets.mixkit.co/videos/4893/4893-720.mp4 |
+| friends-dinner-at-home | Friends dinner at home | https://assets.mixkit.co/videos/12134/12134-720.mp4 |
 | girl-running-during-sunset-ties-her-shoelaces | Girl running during sunset ties her shoelaces | https://assets.mixkit.co/videos/4851/4851-720.mp4 |
+| grandmother-on-her-birthday-with-a-cake-with-candles | Grandmother on her birthday with a cake with candles | https://assets.mixkit.co/videos/4781/4781-720.mp4 |
 | green-eye-blinking | Green eye blinking | https://assets.mixkit.co/videos/4257/4257-720.mp4 |
 | group-of-friends-partying-happily | Group of friends partying happily | https://assets.mixkit.co/videos/4640/4640-720.mp4 |
+| group-of-young-people-talking-about-their-presentation | Group of young people talking about their presentation | https://assets.mixkit.co/videos/4788/4788-720.mp4 |
 | hand-of-a-man-tossing-a-coin-in-the-air | Hand of a man tossing a coin in the air | https://assets.mixkit.co/videos/18307/18307-720.mp4 |
 | hands-of-a-person-typing-on-a-cell-phone | Hands of a person typing on a cell phone | https://assets.mixkit.co/videos/4915/4915-720.mp4 |
 | hands-raised-high-on-a-nightclub-dance-floor | Hands raised high on a nightclub dance floor | https://assets.mixkit.co/videos/341/341-720.mp4 |
 | interior-of-the-train-station | Interior of the train station | https://assets.mixkit.co/videos/4390/4390-720.mp4 |
 | joyful-lovers-hugging | Joyful lovers hugging | https://assets.mixkit.co/videos/4643/4643-720.mp4 |
 | lovers-walking-through-a-lavender-field | Lovers walking through a lavender field | https://assets.mixkit.co/videos/4530/4530-720.mp4 |
+| main-lobby-of-central-station-new-york | Main lobby of central station New York | https://assets.mixkit.co/videos/4181/4181-720.mp4 |
 | man-bandaging-his-hand-before-boxing | Man bandaging his hand before boxing | https://assets.mixkit.co/videos/4596/4596-720.mp4 |
+| man-laughing-out-loud-at-his-cell-phone | Man laughing out loud at his cell phone | https://assets.mixkit.co/videos/8741/8741-720.mp4 |
 | man-putting-on-a-jacket | Man putting on a jacket | https://assets.mixkit.co/videos/151/151-720.mp4 |
 | mechanic-repairing-a-car-engine | Mechanic repairing a car engine | https://assets.mixkit.co/videos/4716/4716-720.mp4 |
 | microphone-in-a-party-hall | Microphone in a party hall | https://assets.mixkit.co/videos/4632/4632-720.mp4 |
+| night-club-dancing | Night club dancing | https://assets.mixkit.co/videos/343/343-720.mp4 |
+| nightclub-time-lapse | Nightclub time lapse | https://assets.mixkit.co/videos/351/351-720.mp4 |
+| people-dancing-at-a-music-festival | People dancing at a music festival | https://assets.mixkit.co/videos/4186/4186-720.mp4 |
 | people-dancing-at-a-night-club | People dancing at a night club | https://assets.mixkit.co/videos/4344/4344-720.mp4 |
+| people-dancing-in-a-nightclub | People dancing in a nightclub | https://assets.mixkit.co/videos/4384/4384-720.mp4 |
 | people-getting-into-the-subway-train | People getting into the subway train | https://assets.mixkit.co/videos/1623/1623-720.mp4 |
 | people-having-a-work-meeting-around-a-table | People having a work meeting around a table | https://assets.mixkit.co/videos/4547/4547-720.mp4 |
 | people-in-the-subway-hall-in-tokyo | People in the subway hall in Tokyo | https://assets.mixkit.co/videos/4454/4454-720.mp4 |
@@ -1103,13 +1337,17 @@ Search by type/keyword. `in_repo_file` clips are already in this folder; others 
 | person-typing-on-a-computer-in-detail | Person typing on a computer in detail | https://assets.mixkit.co/videos/4907/4907-720.mp4 |
 | person-working-while-scrolling-on-social-networks | Person working while scrolling on social networks | https://assets.mixkit.co/videos/4908/4908-720.mp4 |
 | pov-flipping-through-a-newspaper | POV flipping through a newspaper | https://assets.mixkit.co/videos/41192/41192-720.mp4 |
+| profile-of-a-distressed-young-woman | Profile of a distressed young woman | https://assets.mixkit.co/videos/8736/8736-720.mp4 |
 | quiet-tokyo-street-at-night | Quiet Tokyo street at night | https://assets.mixkit.co/videos/4451/4451-720.mp4 |
 | scientist-mixing-liquids-in-a-laboratory | Scientist mixing liquids in a laboratory | https://assets.mixkit.co/videos/4719/4719-720.mp4 |
 | scientist-observing-through-a-microscope | Scientist observing through a microscope | https://assets.mixkit.co/videos/4733/4733-720.mp4 |
 | scientist-walking-down-a-corridor | Scientist walking down a corridor | https://assets.mixkit.co/videos/4747/4747-720.mp4 |
 | serving-an-espresso-in-a-cup-of-a-coffee-pot | Serving an espresso in a cup of a coffee pot | https://assets.mixkit.co/videos/3575/3575-720.mp4 |
 | signing-a-contract | Signing a contract | https://assets.mixkit.co/videos/241/241-720.mp4 |
+| silencing-the-alarm-clock-in-the-morning | Silencing the alarm clock in the morning | https://assets.mixkit.co/videos/4758/4758-720.mp4 |
+| skier-at-the-peak-of-a-snowy-mountain | Skier at the peak of a snowy mountain | https://assets.mixkit.co/videos/3362/3362-720.mp4 |
 | skiing-on-a-snowy-slope | Skiing on a snowy slope | https://assets.mixkit.co/videos/3338/3338-720.mp4 |
+| snow-covered-mountain-above-the-clouds | Snow-covered mountain above the clouds | https://assets.mixkit.co/videos/3384/3384-720.mp4 |
 | stage-of-an-electronic-music-festival | Stage of an electronic music festival | https://assets.mixkit.co/videos/4188/4188-720.mp4 |
 | street-with-people-walking-at-dusk | Street with people walking at dusk | https://assets.mixkit.co/videos/3428/3428-720.mp4 |
 | students-in-a-cafeteria-discussing-an-assignment | Students in a cafeteria discussing an assignment | https://assets.mixkit.co/videos/4794/4794-720.mp4 |
@@ -1120,6 +1358,8 @@ Search by type/keyword. `in_repo_file` clips are already in this folder; others 
 | top-of-a-snow-covered-mountain-range-and-pine-forests | Top of a snow-covered mountain range and pine forests | https://assets.mixkit.co/videos/3370/3370-720.mp4 |
 | tourists-skiing-on-a-snowy-slope-in-canada | Tourists skiing on a snowy slope in Canada | https://assets.mixkit.co/videos/3351/3351-720.mp4 |
 | traffic-on-a-rainy-night | Traffic on a rainy night | https://assets.mixkit.co/videos/4331/4331-720.mp4 |
+| two-people-hiking | Two people hiking | https://assets.mixkit.co/videos/114/114-720.mp4 |
+| two-young-friends-laughing-and-fooling-around-in-a-coffee-shop | Two young friends laughing and fooling around in a coffee shop | https://assets.mixkit.co/videos/41225/41225-720.mp4 |
 | waiter-carries-a-cup-of-coffee-to-customer | Waiter carries a cup of coffee to customer | https://assets.mixkit.co/videos/219/219-720.mp4 |
 | walking-of-a-person-on-the-path-of-a-forest | Walking of a person on the path of a forest | https://assets.mixkit.co/videos/32622/32622-720.mp4 |
 | water-coming-out-of-a-tap-in-a-sink | Water coming out of a tap in a sink | https://assets.mixkit.co/videos/3891/3891-720.mp4 |
@@ -1128,6 +1368,9 @@ Search by type/keyword. `in_repo_file` clips are already in this folder; others 
 | woman-meditating-with-her-dog-in-the-sunset | Woman meditating with her dog in the sunset | https://assets.mixkit.co/videos/4800/4800-720.mp4 |
 | woman-sitting-reading-in-pajamas | Woman sitting reading in pajamas | https://assets.mixkit.co/videos/4950/4950-720.mp4 |
 | worried-and-sad-woman-outdoors | Worried and sad woman, outdoors | https://assets.mixkit.co/videos/8739/8739-720.mp4 |
+| young-man-eating-while-watching-television | Young man eating while watching television | https://assets.mixkit.co/videos/26092/26092-720.mp4 |
+| young-man-upset-and-frustrated-receiving-a-message | Young man upset and frustrated receiving a message | https://assets.mixkit.co/videos/8744/8744-720.mp4 |
+| young-woman-lying-down-watching-images-on-her-cell-phone | Young woman lying down watching images on her cell phone | https://assets.mixkit.co/videos/4911/4911-720.mp4 |
 
 ## science
 
@@ -1183,22 +1426,18 @@ Search by type/keyword. `in_repo_file` clips are already in this folder; others 
 | kids-playing-with-robotic-cardboard-arm | Kids playing with robotic cardboard arm | https://assets.mixkit.co/videos/23120/23120-720.mp4 |
 | laboratory-scientist-looking-at-the-phone | Laboratory scientist looking at the phone | https://assets.mixkit.co/videos/17492/17492-720.mp4 |
 | large-abandoned-and-dilapidated-antenna | Large abandoned and dilapidated antenna | https://assets.mixkit.co/videos/5283/5283-720.mp4 |
-| large-satellite-dishes-lined-up-in-a-meadow | Large satellite dishes lined up in a meadow | https://assets.mixkit.co/videos/5292/5292-720.mp4 |
 | lecture-of-anatomy-in-the-classroom | Lecture of anatomy in the classroom | https://assets.mixkit.co/videos/24259/24259-720.mp4 |
 | man-writing-a-chemical-formula-on-the-blackboard | Man writing a chemical formula on the blackboard | https://assets.mixkit.co/videos/23537/23537-720.mp4 |
 | many-balls-bouncing | Many balls bouncing | https://assets.mixkit.co/videos/4399/4399-720.mp4 |
 | mars-spinning-in-space | Mars spinning in space | https://assets.mixkit.co/videos/47594/47594-720.mp4 |
 | medical-scientist-works-on-brain-models-in-lab | Medical scientist works on brain models in lab | https://assets.mixkit.co/videos/5637/5637-720.mp4 |
 | milky-way-illuminating-space-with-its-abundant-stars | Milky way illuminating space with its abundant stars | https://assets.mixkit.co/videos/31781/31781-720.mp4 |
-| milky-way-seen-in-the-sky | Milky Way seen in the sky | https://assets.mixkit.co/videos/10415/10415-720.mp4 |
 | monitor-display-of-a-patient-in-a-hospital | Monitor display of a patient in a hospital | https://assets.mixkit.co/videos/46367/46367-720.mp4 |
 | moon-natural-satellite-of-the-earth | Moon: Natural satellite of the earth | https://assets.mixkit.co/videos/32999/32999-720.mp4 |
-| nebula-in-dark-space | Nebula in dark space | https://assets.mixkit.co/videos/10408/10408-720.mp4 |
 | nebula-texture-in-space | Nebula texture in space | https://assets.mixkit.co/videos/10409/10409-720.mp4 |
 | number-countdown | Number countdown | https://assets.mixkit.co/videos/4327/4327-720.mp4 |
 | numbers-in-a-nixie-tube-counter | Numbers in a nixie tube counter | https://assets.mixkit.co/videos/4326/4326-720.mp4 |
 | observatory-on-top-of-a-mountain-range | Observatory on top of a mountain range | https://assets.mixkit.co/videos/4365/4365-720.mp4 |
-| observatory-under-a-starry-sky | Observatory under a starry sky | https://assets.mixkit.co/videos/4363/4363-720.mp4 |
 | old-satellite-dish-seen-from-below-surrounded-by-trees | Old satellite dish seen from below surrounded by trees | https://assets.mixkit.co/videos/5298/5298-720.mp4 |
 | portrait-of-woman-in-eyeglasses-in-factory | Portrait of woman in eyeglasses in factory | https://assets.mixkit.co/videos/33264/33264-720.mp4 |
 | pov-of-an-astronaut-traveling-in-the-cosmos | POV of an astronaut traveling in the cosmos | https://assets.mixkit.co/videos/12740/12740-720.mp4 |
@@ -1242,7 +1481,6 @@ Search by type/keyword. `in_repo_file` clips are already in this folder; others 
 | teacher-explaining-science-concepts-to-kids | Teacher explaining science concepts to kids | https://assets.mixkit.co/videos/23036/23036-720.mp4 |
 | technology-classroom-with-teacher-and-students | Technology classroom with teacher and students | https://assets.mixkit.co/videos/23298/23298-720.mp4 |
 | texture-of-bright-nebulae-in-the-cosmos | Texture of bright nebulae in the cosmos | https://assets.mixkit.co/videos/31597/31597-720.mp4 |
-| the-cosmos | The cosmos | https://assets.mixkit.co/videos/10410/10410-720.mp4 |
 | trails-of-light-and-gas-traveling-in-space | Trails of light and gas traveling in space | https://assets.mixkit.co/videos/31594/31594-720.mp4 |
 | travel-in-the-starry-sky | Travel in the starry sky | https://assets.mixkit.co/videos/10416/10416-720.mp4 |
 | traveled-in-3d-space-among-red-nebulae-like-fire | Traveled in 3D space among red nebulae like fire | https://assets.mixkit.co/videos/31784/31784-720.mp4 |
@@ -1256,7 +1494,6 @@ Search by type/keyword. `in_repo_file` clips are already in this folder; others 
 | water-dropper-and-lab-tubes | Water dropper and lab tubes | https://assets.mixkit.co/videos/17556/17556-720.mp4 |
 | water-dropper-on-the-lab | Water dropper on the lab | https://assets.mixkit.co/videos/17493/17493-720.mp4 |
 | wind-turbines-at-sunset | Wind turbines at sunset | https://assets.mixkit.co/videos/9291/9291-720.mp4 |
-| woman-looking-into-the-scope-of-a-microscope | Woman looking into the scope of a microscope | https://assets.mixkit.co/videos/4712/4712-720.mp4 |
 | woman-with-a-tablet-in-the-laboratory | Woman with a tablet in the laboratory | https://assets.mixkit.co/videos/23396/23396-720.mp4 |
 | woman-working-with-microscope-in-the-lab | Woman working with microscope in the lab | https://assets.mixkit.co/videos/23140/23140-720.mp4 |
 | woman-working-with-samples-in-laboratory | Woman working with samples in laboratory | https://assets.mixkit.co/videos/21457/21457-720.mp4 |
@@ -1316,12 +1553,10 @@ Search by type/keyword. `in_repo_file` clips are already in this folder; others 
 | business-person-working-with-devices | Business person working with devices | https://assets.mixkit.co/videos/1814/1814-720.mp4 |
 | cheerful-woman-drinking-a-cup-of-coffee | Cheerful woman drinking a cup of coffee | https://assets.mixkit.co/videos/43394/43394-720.mp4 |
 | coffee-and-music-in-the-morning | Coffee and music in the morning | https://assets.mixkit.co/videos/43391/43391-720.mp4 |
-| couple-having-breakfast-cereal-and-see-their-cell-phones | Couple having breakfast cereal and see their cell phones | https://assets.mixkit.co/videos/4857/4857-720.mp4 |
 | couple-sitting-on-a-sofa-back-to-back | Couple sitting on a sofa back to back | https://assets.mixkit.co/videos/4574/4574-720.mp4 |
 | excited-girl-talking-on-video-call-with-her-cell-phone | Excited girl talking on video call with her cell phone | https://assets.mixkit.co/videos/8745/8745-720.mp4 |
 | excited-man-looking-at-his-cellphone | Excited man looking at his cellphone | https://assets.mixkit.co/videos/41175/41175-720.mp4 |
 | face-of-a-woman-listening-to-music-and-dancing | Face of a woman listening to music and dancing | https://assets.mixkit.co/videos/43390/43390-720.mp4 |
-| family-making-a-video-call-on-smartphone | Family making a video call on smartphone | https://assets.mixkit.co/videos/4523/4523-720.mp4 |
 | girl-in-glasses-writing-with-pencil-on-a-notepad | Girl in glasses writing with pencil on a notepad | https://assets.mixkit.co/videos/4953/4953-720.mp4 |
 | girl-lying-down-chatting-on-her-cell-phone-before-sleeping | Girl lying down chatting on her cell phone before sleeping | https://assets.mixkit.co/videos/39789/39789-720.mp4 |
 | girl-lying-on-her-bed-chatting-on-cell-phone | Girl lying on her bed chatting on cell phone | https://assets.mixkit.co/videos/39773/39773-720.mp4 |
@@ -1331,7 +1566,6 @@ Search by type/keyword. `in_repo_file` clips are already in this folder; others 
 | hands-texting-on-a-mobile-phone-at-night | Hands texting on a mobile phone at night | https://assets.mixkit.co/videos/14669/14669-720.mp4 |
 | hands-using-a-cellphone-with-tracking-point-on-a-green-background | Hands using a cellphone with tracking point on a green background | https://assets.mixkit.co/videos/28300/28300-720.mp4 |
 | happy-girl-lying-down-sending-messages-at-night | Happy girl lying down sending messages at night | https://assets.mixkit.co/videos/39782/39782-720.mp4 |
-| man-laughing-out-loud-at-his-cell-phone | Man laughing out loud at his cell phone | https://assets.mixkit.co/videos/8741/8741-720.mp4 |
 | man-on-the-phone-near-a-construction-site | Man on the phone near a construction site | https://assets.mixkit.co/videos/1442/1442-720.mp4 |
 | man-texting-in-a-bar | Man texting in a bar | https://assets.mixkit.co/videos/321/321-720.mp4 |
 | man-texting-on-whatsapp | Man texting on whatsapp | https://assets.mixkit.co/videos/41173/41173-720.mp4 |
@@ -1348,43 +1582,56 @@ Search by type/keyword. `in_repo_file` clips are already in this folder; others 
 | young-happy-woman-laughing-during-a-phone-call | Young happy woman laughing during a phone call | https://assets.mixkit.co/videos/39791/39791-720.mp4 |
 | young-man-lying-on-his-bed-checking-his-smartphone | Young man lying on his bed checking his smartphone | https://assets.mixkit.co/videos/31413/31413-720.mp4 |
 | young-man-on-the-street-typing-on-his-cell-phone | Young man on the street typing on his cell phone | https://assets.mixkit.co/videos/4837/4837-720.mp4 |
-| young-man-upset-and-frustrated-receiving-a-message | Young man upset and frustrated receiving a message | https://assets.mixkit.co/videos/8744/8744-720.mp4 |
 | young-woman-ending-a-call | Young woman ending a call | https://assets.mixkit.co/videos/39815/39815-720.mp4 |
-| young-woman-lying-down-watching-images-on-her-cell-phone | Young woman lying down watching images on her cell phone | https://assets.mixkit.co/videos/4911/4911-720.mp4 |
 
 ## space
 
 | name | title | download |
 |---|---|---|
+| a-young-man-sitting-at-the-terrace-of-a-cozy-cafeteria-opens-his-lapto | A young man sitting at the terrace of a cozy cafeteria opens his laptop and dons his headphones | https://assets.mixkit.co/videos/99905/99905-720.mp4 |
+| abstract-video-of-space-covered-by-a-nebula-and-stars | Abstract video of space covered by a nebula and stars | https://assets.mixkit.co/videos/30076/30076-720.mp4 |
+| annoying-couple-at-the-cinema | Annoying Couple at the Cinema | https://assets.mixkit.co/videos/100298/100298-720.mp4 |
 | aurora-borealis-at-dawn | Aurora borealis at dawn | https://assets.mixkit.co/videos/4040/4040-720.mp4 |
 | aurora-borealis-timelapse | Aurora borealis timelapse | https://assets.mixkit.co/videos/4033/4033-720.mp4 |
 | beautiful-northern-lights-of-yellow-and-pink-tones | Beautiful northern lights of yellow and pink tones | https://assets.mixkit.co/videos/4034/4034-720.mp4 |
 | beautiful-satellite-shot-of-planet-earth | Beautiful satellite shot of planet Earth | https://assets.mixkit.co/videos/45033/45033-720.mp4 |
+| camper-van-in-the-sahara-desert-at-night | Camper van in the Sahara desert at night | https://assets.mixkit.co/videos/4041/4041-720.mp4 |
 | colleagues-in-a-conference-room | Colleagues in a Conference Room | https://assets.mixkit.co/videos/100331/100331-720.mp4 |
 | colleagues-on-a-colorful-coworking-space | Colleagues On A Colorful Coworking Space | https://assets.mixkit.co/videos/100308/100308-720.mp4 |
 | copious-stars-of-the-milky-way-seen-in-the-distance | Copious stars of the milky way seen in the distance | https://assets.mixkit.co/videos/30084/30084-720.mp4 |
 | exploring-the-cosmos | Exploring the cosmos | https://assets.mixkit.co/videos/32910/32910-720.mp4 |
 | flying-across-the-surface-of-a-rocky-planet | Flying across the surface of a rocky planet | https://assets.mixkit.co/videos/14540/14540-720.mp4 |
+| flying-into-a-black-hole-in-the-starry-universe | Flying into a black hole in the starry universe | https://assets.mixkit.co/videos/31549/31549-720.mp4 |
 | giant-bright-galaxy-through-abstract-video-overlay | Giant, bright galaxy through abstract video overlay | https://assets.mixkit.co/videos/30069/30069-720.mp4 |
 | going-through-a-space-tunnel-with-fractal-shapes | Going through a space tunnel with fractal shapes | https://assets.mixkit.co/videos/31562/31562-720.mp4 |
 | impressive-space-nebula | Impressive space nebula | https://assets.mixkit.co/videos/14185/14185-720.mp4 |
 | infinite-space-covered-in-stars-and-galaxies-with-gradient-colors | Infinite space covered in stars and galaxies with gradient colors | https://assets.mixkit.co/videos/10417/10417-720.mp4 |
+| large-satellite-dishes-lined-up-in-a-meadow | Large satellite dishes lined up in a meadow | https://assets.mixkit.co/videos/5292/5292-720.mp4 |
+| layer-of-luminous-particles-in-space | Layer of luminous particles in space | https://assets.mixkit.co/videos/18140/18140-720.mp4 |
+| lines-of-particles-waving-in-space | Lines of particles waving in space | https://assets.mixkit.co/videos/19215/19215-720.mp4 |
+| luminous-particles-on-black-background | Luminous particles on black background | https://assets.mixkit.co/videos/18142/18142-720.mp4 |
 | milky-way-in-the-cosmos | Milky way in the cosmos | https://assets.mixkit.co/videos/19636/19636-720.mp4 |
+| milky-way-moving-and-mountains-silhouette | Milky way moving and mountains silhouette | https://assets.mixkit.co/videos/9616/9616-720.mp4 |
+| milky-way-seen-in-the-sky | Milky Way seen in the sky | https://assets.mixkit.co/videos/10415/10415-720.mp4 |
 | moon-close-up-shot | Moon close up shot | https://assets.mixkit.co/videos/4081/4081-720.mp4 |
+| nebula-in-dark-space | Nebula in dark space | https://assets.mixkit.co/videos/10408/10408-720.mp4 |
 | night-sky-covered-with-stars | Night sky covered with stars | https://assets.mixkit.co/videos/39768/39768-720.mp4 |
 | night-sky-with-stars-at-a-calm-lake-time-lapse | Night sky with stars at a calm lake, time lapse | https://assets.mixkit.co/videos/1704/1704-720.mp4 |
 | northern-lights-above-the-mountains | Northern Lights above the mountains | https://assets.mixkit.co/videos/4039/4039-720.mp4 |
 | northern-lights-behind-two-mountains | Northern Lights behind two mountains | https://assets.mixkit.co/videos/4035/4035-720.mp4 |
 | northern-lights-in-the-night-sky | Northern Lights in the night sky | https://assets.mixkit.co/videos/4037/4037-720.mp4 |
 | northern-lights-of-blue-and-green-colors-in-the-night-sky | Northern Lights of blue and green colors in the night sky | https://assets.mixkit.co/videos/4038/4038-720.mp4 |
+| observatory-under-a-starry-sky | Observatory under a starry sky | https://assets.mixkit.co/videos/4363/4363-720.mp4 |
 | overlapping-spatial-images-abstract-video | Overlapping spatial images abstract video | https://assets.mixkit.co/videos/30031/30031-720.mp4 |
 | red-or-blood-moon-time-lapse | Red or blood moon time lapse | https://assets.mixkit.co/videos/4080/4080-720.mp4 |
 | rendering-of-a-black-hole-rotating-in-the-darkness-of-space | Rendering of a Black Hole rotating in the darkness of space | https://assets.mixkit.co/videos/45020/45020-720.mp4 |
 | shapes-in-space-of-a-supernova | Shapes in space of a supernova | https://assets.mixkit.co/videos/10418/10418-720.mp4 |
 | shining-stars-around-a-blue-nebula | Shining stars around a blue nebula | https://assets.mixkit.co/videos/30073/30073-720.mp4 |
+| sparkles-of-neon-lights-flying-in-the-dark | Sparkles of neon lights flying in the dark | https://assets.mixkit.co/videos/18151/18151-720.mp4 |
 | star-abundant-space-via-overlay-image | Star-Abundant Space via Overlay Image | https://assets.mixkit.co/videos/30059/30059-720.mp4 |
 | starry-night-in-the-desert | Starry night in the desert | https://assets.mixkit.co/videos/46119/46119-720.mp4 |
 | stars-in-space-background | Stars in space background | https://assets.mixkit.co/videos/1610/1610-720.mp4 |
+| the-cosmos | The cosmos | https://assets.mixkit.co/videos/10410/10410-720.mp4 |
 | time-lapse-of-an-awesome-star-shower | Time-lapse of an awesome star shower | https://assets.mixkit.co/videos/14468/14468-720.mp4 |
 | time-lapse-of-the-stars-in-the-sky | Time-lapse of the stars in the sky | https://assets.mixkit.co/videos/14428/14428-720.mp4 |
 | traveling-between-the-stars-and-nebulae | Traveling between the stars and nebulae | https://assets.mixkit.co/videos/14151/14151-720.mp4 |
@@ -1398,16 +1645,23 @@ Search by type/keyword. `in_repo_file` clips are already in this folder; others 
 | name | title | download |
 |---|---|---|
 | accelerating-car-dashboard | Accelerating car dashboard | https://assets.mixkit.co/videos/64/64-720.mp4 |
+| athletic-man-doing-reps-with-a-large-dumbbell | Athletic man doing reps with a large dumbbell | https://assets.mixkit.co/videos/40788/40788-720.mp4 |
 | basketball-player-dribbling-ball | Basketball player dribbling ball | https://assets.mixkit.co/videos/744/744-720.mp4 |
 | basketball-player-dribbling-then-dunking | Basketball player dribbling then dunking | https://assets.mixkit.co/videos/2285/2285-720.mp4 |
 | boxer-is-knocked-out-when-getting-hit-in-a-ring | Boxer is knocked out when getting hit in a ring | https://assets.mixkit.co/videos/40969/40969-720.mp4 |
+| boxer-training-in-the-ring | Boxer training in the ring | https://assets.mixkit.co/videos/40948/40948-720.mp4 |
+| boxers-hitting-in-a-fight | Boxers hitting in a fight | https://assets.mixkit.co/videos/40967/40967-720.mp4 |
+| classic-red-sports-car | Classic red sports car | https://assets.mixkit.co/videos/5017/5017-720.mp4 |
 | close-shot-of-a-soccer-player-shooting-a-penalty | Close shot of a soccer player shooting a penalty | https://assets.mixkit.co/videos/43494/43494-720.mp4 |
 | close-up-of-red-sports-car | Close up of red sports car | https://assets.mixkit.co/videos/63/63-720.mp4 |
 | closeup-of-red-sports-car | Closeup of red sports car | https://assets.mixkit.co/videos/49/49-720.mp4 |
 | closeup-of-sports-car-engine | Closeup of sports car engine | https://assets.mixkit.co/videos/65/65-720.mp4 |
+| convertible-sports-car-parking | Convertible sports car parking | https://assets.mixkit.co/videos/75/75-720.mp4 |
 | goal-play-in-a-semi-professional-soccer-game | Goal play in a semi-professional soccer game | https://assets.mixkit.co/videos/43499/43499-720.mp4 |
+| hands-of-a-soccer-team-making-a-cheer | Hands of a soccer team making a cheer | https://assets.mixkit.co/videos/43479/43479-720.mp4 |
 | intense-semi-pro-boxing-match | Intense semi-pro boxing match | https://assets.mixkit.co/videos/40957/40957-720.mp4 |
 | jogging-behind-a-man-in-the-park | Jogging behind a man in the park | https://assets.mixkit.co/videos/721/721-720.mp4 |
+| juggling-the-ball | Juggling the ball | https://assets.mixkit.co/videos/42541/42541-720.mp4 |
 | kickbox-fighter-resting-in-the-ring | Kickbox fighter resting in the ring | https://assets.mixkit.co/videos/40961/40961-720.mp4 |
 | legs-of-a-woman-when-running-on-a-running-track | Legs of a woman when running on a running track | https://assets.mixkit.co/videos/32812/32812-720.mp4 |
 | lightweight-boxer-practicing-in-a-dark-boxing-ring | Lightweight boxer practicing in a dark boxing ring | https://assets.mixkit.co/videos/45874/45874-720.mp4 |
@@ -1416,26 +1670,57 @@ Search by type/keyword. `in_repo_file` clips are already in this folder; others 
 | man-doing-push-ups-using-dumbbells | Man doing push ups using dumbbells | https://assets.mixkit.co/videos/40248/40248-720.mp4 |
 | man-exercising-with-a-kettlebell | Man exercising with a kettlebell | https://assets.mixkit.co/videos/4506/4506-720.mp4 |
 | man-jogging-on-a-pedestrian-bridge-in-the-city | Man jogging on a pedestrian bridge in the city | https://assets.mixkit.co/videos/40766/40766-720.mp4 |
+| man-jogging-on-a-running-track-on-a-sunny-day | Man jogging on a running track on a sunny day | https://assets.mixkit.co/videos/32799/32799-720.mp4 |
+| man-playing-tennis | Man playing tennis | https://assets.mixkit.co/videos/877/877-720.mp4 |
+| man-running-on-trail-in-the-park | Man running on trail in the park | https://assets.mixkit.co/videos/719/719-720.mp4 |
 | man-traveling-through-the-desert-on-his-motorcycle | Man traveling through the desert on his motorcycle | https://assets.mixkit.co/videos/43114/43114-720.mp4 |
 | man-walking-through-forest | Man walking through forest | https://assets.mixkit.co/videos/86/86-720.mp4 |
+| men-coming-to-play-soccer-football | Men coming to play soccer football | https://assets.mixkit.co/videos/4567/4567-720.mp4 |
 | one-on-one-in-a-soccer-game | One on one in a soccer game | https://assets.mixkit.co/videos/43483/43483-720.mp4 |
+| one-on-one-in-basketball-training | One-on-one in basketball training | https://assets.mixkit.co/videos/44468/44468-720.mp4 |
 | parked-red-sports-car | Parked red sports car | https://assets.mixkit.co/videos/66/66-720.mp4 |
 | penalty-kick-seen-from-behind-the-goal-nets | Penalty kick seen from behind the goal nets | https://assets.mixkit.co/videos/43495/43495-720.mp4 |
+| person-swimming-in-a-pool | Person swimming in a pool | https://assets.mixkit.co/videos/3173/3173-720.mp4 |
 | play-between-two-teams-in-a-soccer-match | Play between two teams in a soccer match | https://assets.mixkit.co/videos/43481/43481-720.mp4 |
+| player-accommodating-the-ball-and-shooting-a-penalty | Player accommodating the ball and shooting a penalty | https://assets.mixkit.co/videos/43492/43492-720.mp4 |
 | player-dribbling-in-a-one-on-one-in-a-soccer-game | Player dribbling in a one on one, in a soccer game | https://assets.mixkit.co/videos/43484/43484-720.mp4 |
 | red-sports-car | Red sports car | https://assets.mixkit.co/videos/74/74-720.mp4 |
 | red-sports-car-side-view | Red sports car side view | https://assets.mixkit.co/videos/50/50-720.mp4 |
 | semi-pro-soccer-game | Semi-pro soccer game | https://assets.mixkit.co/videos/43485/43485-720.mp4 |
+| semi-professional-soccer-match | Semi-professional soccer match | https://assets.mixkit.co/videos/43482/43482-720.mp4 |
+| silhouette-of-man-drinking-water | Silhouette of man drinking water | https://assets.mixkit.co/videos/597/597-720.mp4 |
 | silhouette-of-woman-stretching-her-arms | Silhouette of woman stretching her arms | https://assets.mixkit.co/videos/780/780-720.mp4 |
+| skier-going-down-a-snowy-slope | Skier going down a snowy slope | https://assets.mixkit.co/videos/3380/3380-720.mp4 |
+| skiers-going-down-a-canadian-mountain | Skiers going down a Canadian mountain | https://assets.mixkit.co/videos/3378/3378-720.mp4 |
 | skilled-basketball-player-shooting-baskets-training-alone | Skilled basketball player shooting baskets, training alone | https://assets.mixkit.co/videos/44448/44448-720.mp4 |
+| skilled-basketball-player-training-dunk | Skilled basketball player training dunk | https://assets.mixkit.co/videos/44455/44455-720.mp4 |
+| skilled-footballer-demonstrating-ball-juggling-prowess | Skilled footballer demonstrating ball juggling prowess | https://assets.mixkit.co/videos/43491/43491-720.mp4 |
+| skillful-soccer-player-shoots-on-goal | Skillful soccer player shoots on goal | https://assets.mixkit.co/videos/43497/43497-720.mp4 |
+| skillful-soccer-players-passing-the-ball-with-juggling | Skillful soccer players passing the ball with juggling | https://assets.mixkit.co/videos/43486/43486-720.mp4 |
 | snowy-hills-with-clouds | Snowy hills with clouds | https://assets.mixkit.co/videos/3371/3371-720.mp4 |
+| soccer-match-on-a-grass-court-from-above | Soccer match on a grass court from above | https://assets.mixkit.co/videos/41372/41372-720.mp4 |
+| sports-car-parked-next-to-a-highway | Sports car parked next to a highway | https://assets.mixkit.co/videos/53/53-720.mp4 |
 | steps-of-a-person-jogging-outside | Steps of a person jogging outside | https://assets.mixkit.co/videos/40765/40765-720.mp4 |
 | stylish-woman-leaning-in-a-camaro | Stylish woman leaning in a Camaro | https://assets.mixkit.co/videos/44556/44556-720.mp4 |
+| stylish-woman-posing-with-a-camaro-car | Stylish woman posing with a Camaro car | https://assets.mixkit.co/videos/44560/44560-720.mp4 |
 | stylish-woman-sitting-in-a-sports-car | Stylish woman sitting in a sports car | https://assets.mixkit.co/videos/44542/44542-720.mp4 |
 | stylish-woman-sitting-on-a-camaro | Stylish woman sitting on a Camaro | https://assets.mixkit.co/videos/44555/44555-720.mp4 |
 | stylish-woman-sitting-on-a-sports-car | Stylish woman sitting on a sports car | https://assets.mixkit.co/videos/44545/44545-720.mp4 |
+| stylish-woman-smoking-sitting-next-to-sports-car | Stylish woman smoking sitting next to sports car | https://assets.mixkit.co/videos/44544/44544-720.mp4 |
 | surfer-riding-the-waves | Surfer riding the waves | https://assets.mixkit.co/videos/1076/1076-720.mp4 |
+| swimming-underwater-in-a-pool | Swimming underwater in a pool | https://assets.mixkit.co/videos/3171/3171-720.mp4 |
+| talented-basketball-player-dunking | Talented basketball player dunking | https://assets.mixkit.co/videos/44454/44454-720.mp4 |
+| tennis-player-serving | Tennis player serving | https://assets.mixkit.co/videos/873/873-720.mp4 |
+| tennis-players-at-an-outdoor-court | Tennis players at an outdoor court | https://assets.mixkit.co/videos/869/869-720.mp4 |
+| tracking-a-man-through-the-forest | Tracking a man through the forest | https://assets.mixkit.co/videos/87/87-720.mp4 |
+| tracking-shot-of-a-person-surfing-waves | Tracking shot of a person surfing waves | https://assets.mixkit.co/videos/1128/1128-720.mp4 |
+| two-cars-speeding | Two cars speeding | https://assets.mixkit.co/videos/615/615-720.mp4 |
+| two-men-on-a-ring-fighting-in-a-boxing-match | Two men on a ring fighting in a boxing match | https://assets.mixkit.co/videos/40974/40974-720.mp4 |
+| view-from-the-top-of-a-boxing-match-on-a-ring | View from the top of a boxing match on a ring | https://assets.mixkit.co/videos/40972/40972-720.mp4 |
+| wheel-of-a-rotating-bicycle-in-a-close-and-detailed-shot | Wheel of a rotating bicycle, in a close and detailed shot | https://assets.mixkit.co/videos/40875/40875-720.mp4 |
 | woman-doing-warm-up-exercises | Woman doing warm up exercises | https://assets.mixkit.co/videos/583/583-720.mp4 |
+| woman-running-fast-on-a-running-track | Woman running fast on a running track | https://assets.mixkit.co/videos/32792/32792-720.mp4 |
+| young-fitness-woman-jumping-a-box-in-her-workout | Young fitness woman jumping a box in her workout | https://assets.mixkit.co/videos/40246/40246-720.mp4 |
 | young-stylish-woman-in-a-sports-car | Young stylish woman in a sports car | https://assets.mixkit.co/videos/44541/44541-720.mp4 |
 
 ## student
@@ -1457,7 +1742,6 @@ Search by type/keyword. `in_repo_file` clips are already in this folder; others 
 | boy-reading-a-book-in-a-library | Boy reading a book in a library | https://assets.mixkit.co/videos/4510/4510-720.mp4 |
 | father-helping-his-son-with-the-math-studies-over-the-living-room-tabl | Father helping his son with the math studies over the living room table at night | https://assets.mixkit.co/videos/50124/50124-720.mp4 |
 | group-of-college-students-working-together-in-a-classroom | Group of college students working together in a classroom | https://assets.mixkit.co/videos/48166/48166-720.mp4 |
-| group-of-young-people-talking-about-their-presentation | Group of young people talking about their presentation | https://assets.mixkit.co/videos/4788/4788-720.mp4 |
 | indian-architect-students-discussing-the-project | Indian architect students discussing the project | https://assets.mixkit.co/videos/23006/23006-720.mp4 |
 | little-girl-doing-homework-on-a-laptop | Little girl doing homework on a laptop | https://assets.mixkit.co/videos/4757/4757-720.mp4 |
 | little-girl-studying-mathematics-in-her-living-room | Little girl studying mathematics in her living room | https://assets.mixkit.co/videos/4792/4792-720.mp4 |
@@ -1702,6 +1986,13 @@ Search by type/keyword. `in_repo_file` clips are already in this folder; others 
 
 | name | title | download |
 |---|---|---|
+| a-couple-talking-on-the-beach-at-sunset | A couple talking on the beach at sunset | https://assets.mixkit.co/videos/44475/44475-720.mp4 |
+| aerial-panorama-of-a-landscape-with-mountains-and-a-lake | Aerial panorama of a landscape with mountains and a lake | https://assets.mixkit.co/videos/42491/42491-720.mp4 |
+| aerial-view-of-a-beautiful-landscape-of-a-small-island | Aerial view of a beautiful landscape of a small island | https://assets.mixkit.co/videos/5368/5368-720.mp4 |
+| aerial-view-of-a-beautiful-seashore | Aerial view of a beautiful seashore | https://assets.mixkit.co/videos/10332/10332-720.mp4 |
+| aerial-view-of-a-couple-of-roads-with-cars | Aerial view of a couple of roads with cars | https://assets.mixkit.co/videos/41373/41373-720.mp4 |
+| aerial-view-of-a-red-train | Aerial view of a red train | https://assets.mixkit.co/videos/48925/48925-720.mp4 |
+| aerial-view-of-cars-and-trucks-traveling-on-a-highway | Aerial view of cars and trucks traveling on a highway | https://assets.mixkit.co/videos/41361/41361-720.mp4 |
 | aerial-view-of-magnificent-green-hills | Aerial View of Magnificent Green Hills | https://assets.mixkit.co/videos/100408/100408-720.mp4 |
 | atop-the-city-of-tokyo-at-night | Atop the city of Tokyo at night | https://assets.mixkit.co/videos/4455/4455-720.mp4 |
 | beautiful-beach-surrounded-by-nature-seen-from-above | Beautiful beach surrounded by nature seen from above | https://assets.mixkit.co/videos/5371/5371-720.mp4 |
@@ -1709,48 +2000,81 @@ Search by type/keyword. `in_repo_file` clips are already in this folder; others 
 | beautiful-dusk-on-a-large-lake-from-above | Beautiful dusk on a large lake from above | https://assets.mixkit.co/videos/5005/5005-720.mp4 |
 | beautiful-sunset-on-a-bay-from-above | Beautiful sunset on a bay from above | https://assets.mixkit.co/videos/4999/4999-720.mp4 |
 | cars-and-trucks-crossing-on-a-highway-in-nature | Cars and trucks crossing on a highway in nature | https://assets.mixkit.co/videos/44284/44284-720.mp4 |
+| couple-enjoying-a-walk-on-the-beach | Couple enjoying a walk on the beach | https://assets.mixkit.co/videos/44473/44473-720.mp4 |
+| couple-exploring-a-forest | Couple exploring a forest | https://assets.mixkit.co/videos/43151/43151-720.mp4 |
+| couple-having-coffee-in-a-campsite | Couple having coffee in a campsite | https://assets.mixkit.co/videos/43165/43165-720.mp4 |
 | couple-looking-at-a-landscape-in-nature | Couple looking at a landscape in nature | https://assets.mixkit.co/videos/43161/43161-720.mp4 |
 | couple-of-hikers-admiring-the-landscape | Couple of hikers admiring the landscape | https://assets.mixkit.co/videos/43157/43157-720.mp4 |
 | couple-walking-along-a-beach-at-sunset | Couple walking along a beach at sunset | https://assets.mixkit.co/videos/44474/44474-720.mp4 |
+| driving-through-a-forest-on-a-bendy-road | Driving through a forest on a bendy road | https://assets.mixkit.co/videos/45312/45312-720.mp4 |
 | earth-globe-rotating-on-a-dark-background | Earth globe rotating on a dark background | https://assets.mixkit.co/videos/21617/21617-720.mp4 |
+| european-city-from-the-air-with-buildings-to-the-horizon | European city from the air with buildings to the horizon | https://assets.mixkit.co/videos/5015/5015-720.mp4 |
+| fiancees-dancing-and-joking-on-a-sunset | Fiancees dancing and joking on a sunset | https://assets.mixkit.co/videos/4652/4652-720.mp4 |
 | flight-getting-ready-for-departure | Flight getting ready for departure | https://assets.mixkit.co/videos/4065/4065-720.mp4 |
 | flying-over-a-beautiful-sunny-bay | Flying over a beautiful sunny bay | https://assets.mixkit.co/videos/5009/5009-720.mp4 |
 | forest-from-a-car-window-in-a-retro-video | Forest from a car window in a retro video | https://assets.mixkit.co/videos/49698/49698-720.mp4 |
+| friends-enjoying-during-a-road-trip | Friends enjoying during a road trip | https://assets.mixkit.co/videos/40030/40030-720.mp4 |
 | front-plane-with-boarding-ladder | Front plane with boarding ladder | https://assets.mixkit.co/videos/4084/4084-720.mp4 |
 | going-down-a-curved-highway-through-a-mountain-range | Going down a curved highway through a mountain range | https://assets.mixkit.co/videos/41576/41576-720.mp4 |
+| high-view-of-young-people-hiking | High view of young people hiking | https://assets.mixkit.co/videos/43155/43155-720.mp4 |
 | highway-and-gas-station-in-a-flat-and-arid-environment | Highway and gas station in a flat and arid environment | https://assets.mixkit.co/videos/51797/51797-720.mp4 |
 | highway-bridge-in-a-stunning-landscape | Highway Bridge in a Stunning Landscape | https://assets.mixkit.co/videos/100223/100223-720.mp4 |
+| hiker-looking-at-the-sky | Hiker looking at the sky | https://assets.mixkit.co/videos/43159/43159-720.mp4 |
 | hiking-couple-taking-a-selfie | Hiking couple taking a selfie | https://assets.mixkit.co/videos/43150/43150-720.mp4 |
+| huge-argan-tree-in-the-savanna | Huge argan tree in the savanna | https://assets.mixkit.co/videos/4027/4027-720.mp4 |
+| huge-arid-plateau-in-a-view-from-above | Huge arid plateau in a view from above | https://assets.mixkit.co/videos/51795/51795-720.mp4 |
 | landscape-of-a-lake-during-a-red-sunset | Landscape of a lake during a red sunset | https://assets.mixkit.co/videos/5002/5002-720.mp4 |
 | landscape-of-a-large-lake-during-sunset-from-the-air | Landscape of a large lake during sunset from the air | https://assets.mixkit.co/videos/4998/4998-720.mp4 |
+| landscape-with-mountains-and-a-lake-seen-from-above | Landscape with mountains and a lake, seen from above | https://assets.mixkit.co/videos/42490/42490-720.mp4 |
 | large-buildings-from-the-window-of-a-train | Large buildings from the window of a train | https://assets.mixkit.co/videos/3473/3473-720.mp4 |
 | lovers-walking-through-a-forest | Lovers walking through a forest | https://assets.mixkit.co/videos/43153/43153-720.mp4 |
+| man-driving-a-car-between-trees-through-a-forest | Man driving a car between trees through a forest | https://assets.mixkit.co/videos/41555/41555-720.mp4 |
+| man-driving-through-nature-enjoying-the-wind | Man driving through nature enjoying the wind | https://assets.mixkit.co/videos/41563/41563-720.mp4 |
+| man-in-the-rear-view-mirror-traveling-through-a-forest | Man in the rear view mirror traveling through a forest | https://assets.mixkit.co/videos/41560/41560-720.mp4 |
+| man-on-motorcycle-on-a-road-close-up | Man on motorcycle on a road, close up | https://assets.mixkit.co/videos/39929/39929-720.mp4 |
+| man-putting-up-his-tent | Man putting up his tent | https://assets.mixkit.co/videos/43141/43141-720.mp4 |
 | man-traveling-by-motorcycle-on-an-empty-road | Man traveling by motorcycle on an empty road | https://assets.mixkit.co/videos/39912/39912-720.mp4 |
 | motorcyclist-going-down-a-road-seen-from-the-front | Motorcyclist going down a road seen from the front | https://assets.mixkit.co/videos/39930/39930-720.mp4 |
+| mountain-ski-equipment | Mountain ski equipment | https://assets.mixkit.co/videos/4017/4017-720.mp4 |
 | natural-landscape-with-a-road-at-sunset | Natural landscape with a road at sunset | https://assets.mixkit.co/videos/50267/50267-720.mp4 |
+| nature-of-a-road-by-car-in-a-retro-video | Nature of a road by car in a retro video | https://assets.mixkit.co/videos/49697/49697-720.mp4 |
 | navigating-the-central-canal-of-venice | Navigating the central canal of Venice | https://assets.mixkit.co/videos/4691/4691-720.mp4 |
+| nice-walk-on-the-beach-as-a-couple | Nice walk on the beach as a couple | https://assets.mixkit.co/videos/44493/44493-720.mp4 |
 | nostalgic-girl-looking-thru-a-window-bus | Nostalgic girl looking thru a window bus | https://assets.mixkit.co/videos/47442/47442-720.mp4 |
 | palm-tree-on-a-sunny-day | Palm tree on a sunny day | https://assets.mixkit.co/videos/4645/4645-720.mp4 |
 | panorama-from-the-window-of-an-airplane-at-dusk | Panorama from the window of an airplane at dusk | https://assets.mixkit.co/videos/40102/40102-720.mp4 |
+| paris-rooftops | Paris rooftops | https://assets.mixkit.co/videos/4354/4354-720.mp4 |
 | passenger-plane-preparing-for-takeoff | Passenger plane preparing for takeoff | https://assets.mixkit.co/videos/4083/4083-720.mp4 |
+| pensive-girl-watching-thru-a-bus-window | Pensive girl watching thru a bus window | https://assets.mixkit.co/videos/46702/46702-720.mp4 |
 | pink-sunset-sky-from-a-moving-car | Pink sunset sky from a moving car | https://assets.mixkit.co/videos/49694/49694-720.mp4 |
 | plane-landing-on-the-track-in-the-airport | Plane landing on the track in the airport | https://assets.mixkit.co/videos/4007/4007-720.mp4 |
 | plane-on-an-airstrip | Plane on an airstrip | https://assets.mixkit.co/videos/3411/3411-720.mp4 |
 | point-of-view-traveling-slowly-down-a-highway | Point of view traveling slowly down a highway | https://assets.mixkit.co/videos/21572/21572-720.mp4 |
+| riding-a-motorbike-fast-on-a-highway | Riding a motorbike fast on a highway | https://assets.mixkit.co/videos/39920/39920-720.mp4 |
 | road-that-passes-through-the-rugged-relief-of-a-desert | Road that passes through the rugged relief of a desert | https://assets.mixkit.co/videos/51792/51792-720.mp4 |
+| road-trip-as-a-couple-aboard-a-van | Road trip as a couple aboard a van | https://assets.mixkit.co/videos/41582/41582-720.mp4 |
 | road-trip-through-nature-in-a-rearview-mirror-view | Road trip through nature in a rearview mirror view | https://assets.mixkit.co/videos/49701/49701-720.mp4 |
 | rolling-corridor-at-an-airport | Rolling corridor at an airport | https://assets.mixkit.co/videos/4642/4642-720.mp4 |
 | romantic-couple-walk-along-a-beach-at-sunset | Romantic couple walk along a beach at sunset | https://assets.mixkit.co/videos/44495/44495-720.mp4 |
 | rural-landscape-with-grassy-fields-and-distant-mountains | Rural landscape with grassy fields and distant mountains | https://assets.mixkit.co/videos/100229/100229-720.mp4 |
 | scenic-highway-with-mountains-and-open-sky | Scenic highway with mountains and open sky | https://assets.mixkit.co/videos/100341/100341-720.mp4 |
+| seen-from-above-the-highway-an-impressive-red-truck-traverses-the-asph | Seen from above the highway an impressive red truck traverses the asphalt of the road followed by smalls cars | https://assets.mixkit.co/videos/52013/52013-720.mp4 |
 | slowly-peering-out-of-an-airplane-window | Slowly peering out of an airplane window | https://assets.mixkit.co/videos/40101/40101-720.mp4 |
 | small-boat-in-a-great-heavenly-place | Small boat in a great heavenly place | https://assets.mixkit.co/videos/4997/4997-720.mp4 |
+| speedboat-returning-to-a-beautiful-bay-seen-from-the-sky | Speedboat returning to a beautiful bay seen from the sky | https://assets.mixkit.co/videos/5007/5007-720.mp4 |
+| speedboats-sailing-in-clear-water | Speedboats sailing in clear water | https://assets.mixkit.co/videos/5375/5375-720.mp4 |
+| speedy-point-of-view-tour-of-a-highway | Speedy point-of-view tour of a highway | https://assets.mixkit.co/videos/44655/44655-720.mp4 |
 | staff-preparing-passenger-plane-for-take-off | Staff preparing passenger plane for take-off | https://assets.mixkit.co/videos/4003/4003-720.mp4 |
+| sunset-on-a-beach | Sunset on a beach | https://assets.mixkit.co/videos/44490/44490-720.mp4 |
+| sunset-on-a-small-gulf-from-above | Sunset on a small gulf from above | https://assets.mixkit.co/videos/5372/5372-720.mp4 |
+| traveling-along-from-the-driver-point-of-view-on-an-asphalt-a-black-ro | Traveling along from the driver point of view on an asphalt a black road with the sun and the mountains in the background | https://assets.mixkit.co/videos/52453/52453-720.mp4 |
 | traveling-along-from-the-driver-point-of-view-over-an-asphalt-a-black | Traveling along from the driver point of view over an asphalt a black road with the sun and the clear sky in the distance | https://assets.mixkit.co/videos/52454/52454-720.mp4 |
 | traveling-along-the-curvy-asphalted-road-on-a-sunny-day-from-the-drive | Traveling along the curvy asphalted road on a sunny day from the driver's perspective | https://assets.mixkit.co/videos/52450/52450-720.mp4 |
 | traveling-down-a-highway-on-a-sunny-day | Traveling down a highway on a sunny day | https://assets.mixkit.co/videos/42367/42367-720.mp4 |
 | traveling-fast-by-car-on-a-road-in-point-of-view | Traveling fast by car on a road in point of view | https://assets.mixkit.co/videos/44651/44651-720.mp4 |
 | traveling-on-a-nature-road-at-dusk | Traveling on a nature road at dusk | https://assets.mixkit.co/videos/41575/41575-720.mp4 |
+| traveling-on-a-smooth-asphalted-road-at-dawn-surrounded-by-arid-vegeta | Traveling on a smooth asphalted road at dawn surrounded by arid vegetation from the passenger point of view | https://assets.mixkit.co/videos/52451/52451-720.mp4 |
+| traveling-on-an-asphalt-road-curving-along-a-hilly-landscape-during-wh | Traveling on an asphalt road curving along a hilly landscape during what appears to be sunrise or sunset from the rear point of view of the vehicle | https://assets.mixkit.co/videos/52456/52456-720.mp4 |
 | traveling-on-an-empty-road-covered-in-trees | Traveling on an empty road covered in trees | https://assets.mixkit.co/videos/4852/4852-720.mp4 |
 | traveling-on-the-highway-on-a-sunny-day | Traveling on the highway on a sunny day | https://assets.mixkit.co/videos/42368/42368-720.mp4 |
 | tropical-island-landscape-view | Tropical island landscape view | https://assets.mixkit.co/videos/4692/4692-720.mp4 |
@@ -1761,10 +2085,57 @@ Search by type/keyword. `in_repo_file` clips are already in this folder; others 
 | view-inside-a-wagon-in-motion | View inside a wagon in motion | https://assets.mixkit.co/videos/4333/4333-720.mp4 |
 | view-out-of-a-car-window-at-night | View out of a car window at night | https://assets.mixkit.co/videos/42037/42037-720.mp4 |
 | walking-a-path-that-crosses-a-dense-forest | Walking a path that crosses a dense forest | https://assets.mixkit.co/videos/41574/41574-720.mp4 |
+| waterfall-with-greenery-and-moss | Waterfall with greenery and moss | https://assets.mixkit.co/videos/45315/45315-720.mp4 |
 | waves-coming-to-the-beach | Waves coming to the beach | https://assets.mixkit.co/videos/5016/5016-720.mp4 |
 | wheels-of-a-motorcycle-traveling-fast-down-a-road | Wheels of a motorcycle traveling fast down a road | https://assets.mixkit.co/videos/39917/39917-720.mp4 |
 | white-van-crossing-a-desert-in-an-aerial-shot | White van crossing a desert in an aerial shot | https://assets.mixkit.co/videos/44621/44621-720.mp4 |
+| young-man-driving-during-a-road-trip-through-nature | Young man driving during a road trip through nature | https://assets.mixkit.co/videos/41584/41584-720.mp4 |
 | young-people-walking-through-a-forest | Young people walking through a forest | https://assets.mixkit.co/videos/43152/43152-720.mp4 |
+
+## water
+
+| name | title | download |
+|---|---|---|
+| aerial-view-of-a-large-river | Aerial view of a large river | https://assets.mixkit.co/videos/43605/43605-720.mp4 |
+| aerial-view-of-sea-waves-crash-at-a-rock | Aerial view of sea waves crash at a rock | https://assets.mixkit.co/videos/51506/51506-720.mp4 |
+| aerial-view-of-the-beautiful-turquoise-waves-crashing-on-the-sand-beac | Aerial view of the beautiful turquoise waves crashing on the sand beach with white umbrellas | https://assets.mixkit.co/videos/51500/51500-720.mp4 |
+| air-bubbles-underwater-upside-video | Air bubbles underwater, upside video | https://assets.mixkit.co/videos/1273/1273-720.mp4 |
+| beautiful-aerial-shot-of-beach-shore | Beautiful aerial shot of beach shore | https://assets.mixkit.co/videos/1085/1085-720.mp4 |
+| cargo-ship-full-of-containers | Cargo ship full of containers | https://assets.mixkit.co/videos/4011/4011-720.mp4 |
+| cascading-waterfall-with-lush-greenery | Cascading waterfall with lush greenery | https://assets.mixkit.co/videos/100176/100176-720.mp4 |
+| colorful-rain-soaked-bokeh-lights-at-night | Colorful rain-soaked bokeh lights at night | https://assets.mixkit.co/videos/99841/99841-720.mp4 |
+| flock-of-black-birds-flying-in-the-sky-during-sunset | Flock of black birds flying in the sky during sunset | https://assets.mixkit.co/videos/51490/51490-720.mp4 |
+| flying-over-a-green-mangrove-swamp-with-mountain-in-the-distance-and-a | Flying over a green mangrove swamp with mountain in the distance and a clear sky | https://assets.mixkit.co/videos/51501/51501-720.mp4 |
+| foaming-waves-on-the-shore-of-a-beach | Foaming waves on the shore of a beach | https://assets.mixkit.co/videos/51505/51505-720.mp4 |
+| forest-stream-in-the-sunlight | Forest stream in the sunlight | https://assets.mixkit.co/videos/529/529-720.mp4 |
+| lake-surrounded-by-dry-grass-in-the-savanna | Lake surrounded by dry grass in the savanna | https://assets.mixkit.co/videos/5030/5030-720.mp4 |
+| ocean-waves-bursting-on-the-shore-of-the-coast | Ocean waves bursting on the shore of the coast | https://assets.mixkit.co/videos/4078/4078-720.mp4 |
+| overhead-view-of-a-rocky-coast-and-waves-crashing | Overhead view of a rocky coast and waves crashing | https://assets.mixkit.co/videos/51502/51502-720.mp4 |
+| raft-going-slowly-down-a-river | Raft going slowly down a river | https://assets.mixkit.co/videos/1218/1218-720.mp4 |
+| rain-falling-from-the-roof-on-a-rainy-day | Rain falling from the roof on a rainy day | https://assets.mixkit.co/videos/2716/2716-720.mp4 |
+| rain-falling-on-the-water-of-a-lake-seen-up-close | Rain falling on the water of a lake seen up close | https://assets.mixkit.co/videos/18312/18312-720.mp4 |
+| raindrops-on-a-window-with-blurred-lights-in-the-background | Raindrops on a window with blurred lights in the background | https://assets.mixkit.co/videos/99839/99839-720.mp4 |
+| raindrops-on-glass-with-blurred-city-lights-in-the-background | Raindrops on glass with blurred city lights in the background | https://assets.mixkit.co/videos/99834/99834-720.mp4 |
+| raindrops-on-green-leaves | Raindrops on green leaves | https://assets.mixkit.co/videos/2206/2206-720.mp4 |
+| single-drops-of-water-create-ripples | Single drops of water create ripples | https://assets.mixkit.co/videos/110/110-720.mp4 |
+| small-river-in-the-forest | Small river in the forest | https://assets.mixkit.co/videos/4374/4374-720.mp4 |
+| stunning-sunset-seen-from-the-sea | Stunning sunset seen from the sea | https://assets.mixkit.co/videos/4119/4119-720.mp4 |
+| sunrise-on-a-virgin-pacific-beach | Sunrise on a virgin Pacific beach | https://assets.mixkit.co/videos/51492/51492-720.mp4 |
+| sunset-behind-the-skyline-on-the-beach-over-the-sea | Sunset behind the skyline on the beach over the sea | https://assets.mixkit.co/videos/51445/51445-720.mp4 |
+| turquoise-ocean-background-with-foaming-waves | Turquoise ocean background with foaming waves | https://assets.mixkit.co/videos/2091/2091-720.mp4 |
+| water-crashes-among-rocks | Water crashes among rocks | https://assets.mixkit.co/videos/570/570-720.mp4 |
+| water-drops-creating-ripples | Water drops creating ripples | https://assets.mixkit.co/videos/106/106-720.mp4 |
+| water-falling-over-stones | Water falling over stones | https://assets.mixkit.co/videos/2186/2186-720.mp4 |
+| water-in-slow-motion-flows-down-the-river-creating-a-foam-and-waves-th | Water in slow motion flows down the river creating a foam and waves through the rocks | https://assets.mixkit.co/videos/51600/51600-720.mp4 |
+| water-surface-when-ice-falls-in-slow-motion | Water surface when ice falls in slow motion | https://assets.mixkit.co/videos/51945/51945-720.mp4 |
+| waterfall-between-green-hills | Waterfall Between Green Hills | https://assets.mixkit.co/videos/100174/100174-720.mp4 |
+| waterfall-in-forest | Waterfall in forest | https://assets.mixkit.co/videos/2213/2213-720.mp4 |
+| waterfall-landscape | Waterfall landscape | https://assets.mixkit.co/videos/572/572-720.mp4 |
+| watering-a-flower-pot | Watering a flower pot | https://assets.mixkit.co/videos/1780/1780-720.mp4 |
+| waves-in-the-water | Waves in the water | https://assets.mixkit.co/videos/1164/1164-720.mp4 |
+| waves-reaching-the-shore | Waves reaching the shore | https://assets.mixkit.co/videos/1925/1925-720.mp4 |
+| white-sand-beach-background | White sand beach background | https://assets.mixkit.co/videos/1564/1564-720.mp4 |
+| window-on-a-rainy-day | Window on a rainy day | https://assets.mixkit.co/videos/2846/2846-720.mp4 |
 
 ## working
 
@@ -1787,7 +2158,6 @@ Search by type/keyword. `in_repo_file` clips are already in this folder; others 
 | parcel-clerk-placing-boxes-on-a-loading-dolly | Parcel clerk placing boxes on a loading dolly | https://assets.mixkit.co/videos/31267/31267-720.mp4 |
 | pointing-to-blueprints | Pointing to blueprints | https://assets.mixkit.co/videos/1439/1439-720.mp4 |
 | programmer-working-with-codes-on-a-computer | Programmer working with codes on a computer | https://assets.mixkit.co/videos/41637/41637-720.mp4 |
-| ride-through-the-streets-of-london | Ride through the streets of London | https://assets.mixkit.co/videos/4263/4263-720.mp4 |
 | serving-coffee-in-a-cup-at-a-coffee-shop | Serving coffee in a cup at a coffee shop | https://assets.mixkit.co/videos/3574/3574-720.mp4 |
 | slow-motion-video-of-a-fruit-and-veggie-stand | Slow motion video of a fruit and veggie stand | https://assets.mixkit.co/videos/991/991-720.mp4 |
 | two-construction-workers | Two construction workers | https://assets.mixkit.co/videos/1436/1436-720.mp4 |
