@@ -1,0 +1,10 @@
+{
+  "background": "#272822",
+  "text": "#F8F8F2",
+  "keyword": "#F92672",
+  "function": "#A6E22E",
+  "string": "#E6DB74",
+  "number": "#AE81FF",
+  "comment": "#75715E",
+  "type": "#66D9EF"
+}
