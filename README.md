@@ -1,0 +1,9 @@
+# CodeWithIsmail Reusable Kit
+
+Reusable files every video draws from. Per-video code, output, datasets, screens and charts are generated per video and do not belong here.
+
+## Changelog
+- 2026-12-30: kit created - 1544 Lucide icons, brand logos, fonts, mockups, illustrations, SFX, intro beds, 60s dim background music beds, textures, thumbnail elements, UI chrome, palette tokens. B-roll folder empty until CC0 clips are added with attribution. Excel logo not included (no clear-licence source found).
+
+## Licence rule
+Every pack folder has ATTRIBUTIONS.md (title, author, source URL, licence). Anything with an unclear licence must not be used.
