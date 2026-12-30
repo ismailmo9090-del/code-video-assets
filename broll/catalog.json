@@ -1,5 +1,5 @@
 {
- "count": 1990,
+ "count": 2004,
  "how_to_use": "Search name/keywords/category. If in_repo_file is set, use that file directly. Otherwise download download_url (720p) at production time, save as name.mp4, use in video. Do not redistribute clips as a standalone stock pack.",
  "clips": [
   {
@@ -78,24 +78,6 @@
    "download_url": "https://assets.mixkit.co/videos/44818/44818-720.mp4",
    "licence": "Mixkit License (free commercial use, no attribution required; do not redistribute as standalone stock pack)",
    "in_repo_file": "abstract-video-of-a-liquid-with-dark-ink-flowing.mp4"
-  },
-  {
-   "name": "aerial-view-of-waves-hitting-a-small-cliff",
-   "title": "Aerial view of waves hitting a small cliff",
-   "category": "abstract",
-   "keywords": [
-    "abstract",
-    "aerial",
-    "cliff",
-    "hitting",
-    "small",
-    "view",
-    "waves"
-   ],
-   "mixkit_id": 51455,
-   "download_url": "https://assets.mixkit.co/videos/51455/51455-720.mp4",
-   "licence": "Mixkit License (free commercial use, no attribution required; do not redistribute as standalone stock pack)",
-   "in_repo_file": null
   },
   {
    "name": "black-ink-enter-a-transparent-liquid-medium-with-force-creating-a-mesm",
@@ -9587,6 +9569,26 @@
    "in_repo_file": null
   },
   {
+   "name": "baby-on-the-belly-of-his-mother-plays-and-smiles",
+   "title": "Baby on the belly of his mother plays and smiles",
+   "category": "family",
+   "keywords": [
+    "and",
+    "baby",
+    "belly",
+    "family",
+    "his",
+    "mother",
+    "plays",
+    "smiles",
+    "the"
+   ],
+   "mixkit_id": 4042,
+   "download_url": "https://assets.mixkit.co/videos/4042/4042-720.mp4",
+   "licence": "Mixkit License (free commercial use, no attribution required; do not redistribute as standalone stock pack)",
+   "in_repo_file": null
+  },
+  {
    "name": "bored-kids-playing-chess",
    "title": "Bored kids playing chess",
    "category": "family",
@@ -9618,6 +9620,41 @@
    ],
    "mixkit_id": 46049,
    "download_url": "https://assets.mixkit.co/videos/46049/46049-720.mp4",
+   "licence": "Mixkit License (free commercial use, no attribution required; do not redistribute as standalone stock pack)",
+   "in_repo_file": null
+  },
+  {
+   "name": "christmas-dinner-with-friends",
+   "title": "Christmas dinner with friends",
+   "category": "family",
+   "keywords": [
+    "christmas",
+    "dinner",
+    "family",
+    "friends",
+    "with"
+   ],
+   "mixkit_id": 42144,
+   "download_url": "https://assets.mixkit.co/videos/42144/42144-720.mp4",
+   "licence": "Mixkit License (free commercial use, no attribution required; do not redistribute as standalone stock pack)",
+   "in_repo_file": null
+  },
+  {
+   "name": "couple-receiving-welcome-gifts-from-their-neighbors",
+   "title": "Couple receiving welcome gifts from their neighbors",
+   "category": "family",
+   "keywords": [
+    "couple",
+    "family",
+    "from",
+    "gifts",
+    "neighbors",
+    "receiving",
+    "their",
+    "welcome"
+   ],
+   "mixkit_id": 4725,
+   "download_url": "https://assets.mixkit.co/videos/4725/4725-720.mp4",
    "licence": "Mixkit License (free commercial use, no attribution required; do not redistribute as standalone stock pack)",
    "in_repo_file": null
   },
@@ -9806,6 +9843,23 @@
    "in_repo_file": null
   },
   {
+   "name": "father-and-daughter-using-a-telescope",
+   "title": "Father and daughter using a telescope",
+   "category": "family",
+   "keywords": [
+    "and",
+    "daughter",
+    "family",
+    "father",
+    "telescope",
+    "using"
+   ],
+   "mixkit_id": 43331,
+   "download_url": "https://assets.mixkit.co/videos/43331/43331-720.mp4",
+   "licence": "Mixkit License (free commercial use, no attribution required; do not redistribute as standalone stock pack)",
+   "in_repo_file": null
+  },
+  {
    "name": "father-and-son-reading-a-book-together",
    "title": "Father and son reading a book together",
    "category": "family",
@@ -9981,6 +10035,23 @@
    "in_repo_file": null
   },
   {
+   "name": "mother-and-daughters-in-a-kitchen-dancing",
+   "title": "Mother and daughters in a kitchen dancing",
+   "category": "family",
+   "keywords": [
+    "and",
+    "dancing",
+    "daughters",
+    "family",
+    "kitchen",
+    "mother"
+   ],
+   "mixkit_id": 4565,
+   "download_url": "https://assets.mixkit.co/videos/4565/4565-720.mp4",
+   "licence": "Mixkit License (free commercial use, no attribution required; do not redistribute as standalone stock pack)",
+   "in_repo_file": null
+  },
+  {
    "name": "mother-and-son-playing-in-their-room",
    "title": "Mother and son playing in their room",
    "category": "family",
@@ -10016,6 +10087,25 @@
    "in_repo_file": null
   },
   {
+   "name": "mother-lying-with-her-baby-on-the-bed",
+   "title": "Mother lying with her baby on the bed",
+   "category": "family",
+   "keywords": [
+    "baby",
+    "bed",
+    "family",
+    "her",
+    "lying",
+    "mother",
+    "the",
+    "with"
+   ],
+   "mixkit_id": 49958,
+   "download_url": "https://assets.mixkit.co/videos/49958/49958-720.mp4",
+   "licence": "Mixkit License (free commercial use, no attribution required; do not redistribute as standalone stock pack)",
+   "in_repo_file": null
+  },
+  {
    "name": "mother-playing-with-her-baby-who-is-crawling-on-the-floor",
    "title": "Mother playing with her baby who is crawling on the floor",
    "category": "family",
@@ -10033,6 +10123,23 @@
    ],
    "mixkit_id": 49952,
    "download_url": "https://assets.mixkit.co/videos/49952/49952-720.mp4",
+   "licence": "Mixkit License (free commercial use, no attribution required; do not redistribute as standalone stock pack)",
+   "in_repo_file": null
+  },
+  {
+   "name": "mother-with-her-happy-daughters",
+   "title": "Mother with her happy daughters",
+   "category": "family",
+   "keywords": [
+    "daughters",
+    "family",
+    "happy",
+    "her",
+    "mother",
+    "with"
+   ],
+   "mixkit_id": 4549,
+   "download_url": "https://assets.mixkit.co/videos/4549/4549-720.mp4",
    "licence": "Mixkit License (free commercial use, no attribution required; do not redistribute as standalone stock pack)",
    "in_repo_file": null
   },
@@ -10074,6 +10181,22 @@
    "in_repo_file": null
   },
   {
+   "name": "portrait-of-a-smiling-little-baby",
+   "title": "Portrait of a smiling little baby",
+   "category": "family",
+   "keywords": [
+    "baby",
+    "family",
+    "little",
+    "portrait",
+    "smiling"
+   ],
+   "mixkit_id": 49974,
+   "download_url": "https://assets.mixkit.co/videos/49974/49974-720.mp4",
+   "licence": "Mixkit License (free commercial use, no attribution required; do not redistribute as standalone stock pack)",
+   "in_repo_file": null
+  },
+  {
    "name": "three-generations-walking-together-at-sunset",
    "title": "Three generations walking together at sunset",
    "category": "family",
@@ -10087,6 +10210,23 @@
    ],
    "mixkit_id": 6472,
    "download_url": "https://assets.mixkit.co/videos/6472/6472-720.mp4",
+   "licence": "Mixkit License (free commercial use, no attribution required; do not redistribute as standalone stock pack)",
+   "in_repo_file": null
+  },
+  {
+   "name": "toast-between-friends-at-a-christmas-dinner",
+   "title": "Toast between friends at a Christmas dinner",
+   "category": "family",
+   "keywords": [
+    "between",
+    "christmas",
+    "dinner",
+    "family",
+    "friends",
+    "toast"
+   ],
+   "mixkit_id": 42139,
+   "download_url": "https://assets.mixkit.co/videos/42139/42139-720.mp4",
    "licence": "Mixkit License (free commercial use, no attribution required; do not redistribute as standalone stock pack)",
    "in_repo_file": null
   },
@@ -10125,6 +10265,24 @@
    ],
    "mixkit_id": 39744,
    "download_url": "https://assets.mixkit.co/videos/39744/39744-720.mp4",
+   "licence": "Mixkit License (free commercial use, no attribution required; do not redistribute as standalone stock pack)",
+   "in_repo_file": null
+  },
+  {
+   "name": "view-at-the-table-of-an-elegant-christmas-dinner",
+   "title": "View at the table of an elegant Christmas dinner",
+   "category": "family",
+   "keywords": [
+    "christmas",
+    "dinner",
+    "elegant",
+    "family",
+    "table",
+    "the",
+    "view"
+   ],
+   "mixkit_id": 42140,
+   "download_url": "https://assets.mixkit.co/videos/42140/42140-720.mp4",
    "licence": "Mixkit License (free commercial use, no attribution required; do not redistribute as standalone stock pack)",
    "in_repo_file": null
   },
@@ -33656,6 +33814,24 @@
    "in_repo_file": null
   },
   {
+   "name": "aerial-view-of-waves-hitting-a-small-cliff",
+   "title": "Aerial view of waves hitting a small cliff",
+   "category": "water",
+   "keywords": [
+    "aerial",
+    "cliff",
+    "hitting",
+    "small",
+    "view",
+    "water",
+    "waves"
+   ],
+   "mixkit_id": 51455,
+   "download_url": "https://assets.mixkit.co/videos/51455/51455-720.mp4",
+   "licence": "Mixkit License (free commercial use, no attribution required; do not redistribute as standalone stock pack)",
+   "in_repo_file": null
+  },
+  {
    "name": "air-bubbles-underwater-upside-video",
    "title": "Air bubbles underwater, upside video",
    "category": "water",
@@ -33686,6 +33862,20 @@
    ],
    "mixkit_id": 1085,
    "download_url": "https://assets.mixkit.co/videos/1085/1085-720.mp4",
+   "licence": "Mixkit License (free commercial use, no attribution required; do not redistribute as standalone stock pack)",
+   "in_repo_file": null
+  },
+  {
+   "name": "bubbles-rising-in-water",
+   "title": "Bubbles rising in water",
+   "category": "water",
+   "keywords": [
+    "bubbles",
+    "rising",
+    "water"
+   ],
+   "mixkit_id": 178,
+   "download_url": "https://assets.mixkit.co/videos/178/178-720.mp4",
    "licence": "Mixkit License (free commercial use, no attribution required; do not redistribute as standalone stock pack)",
    "in_repo_file": null
   },
@@ -33981,6 +34171,23 @@
    "in_repo_file": null
   },
   {
+   "name": "sea-waves-reflecting-the-sunset",
+   "title": "Sea waves reflecting the sunset",
+   "category": "water",
+   "keywords": [
+    "reflecting",
+    "sea",
+    "sunset",
+    "the",
+    "water",
+    "waves"
+   ],
+   "mixkit_id": 1927,
+   "download_url": "https://assets.mixkit.co/videos/1927/1927-720.mp4",
+   "licence": "Mixkit License (free commercial use, no attribution required; do not redistribute as standalone stock pack)",
+   "in_repo_file": null
+  },
+  {
    "name": "single-drops-of-water-create-ripples",
    "title": "Single drops of water create ripples",
    "category": "water",
@@ -34230,6 +34437,23 @@
    "in_repo_file": null
   },
   {
+   "name": "wave-s-lines-of-light-underwater-in-a-pool",
+   "title": "Wave's lines of light underwater in a pool",
+   "category": "water",
+   "keywords": [
+    "light",
+    "lines",
+    "pool",
+    "underwater",
+    "water",
+    "wave"
+   ],
+   "mixkit_id": 1280,
+   "download_url": "https://assets.mixkit.co/videos/1280/1280-720.mp4",
+   "licence": "Mixkit License (free commercial use, no attribution required; do not redistribute as standalone stock pack)",
+   "in_repo_file": null
+  },
+  {
    "name": "waves-in-the-water",
    "title": "Waves in the water",
    "category": "water",
@@ -34256,6 +34480,23 @@
    ],
    "mixkit_id": 1925,
    "download_url": "https://assets.mixkit.co/videos/1925/1925-720.mp4",
+   "licence": "Mixkit License (free commercial use, no attribution required; do not redistribute as standalone stock pack)",
+   "in_repo_file": null
+  },
+  {
+   "name": "white-particles-moving-on-black-background",
+   "title": "White particles moving on black background",
+   "category": "water",
+   "keywords": [
+    "background",
+    "black",
+    "moving",
+    "particles",
+    "water",
+    "white"
+   ],
+   "mixkit_id": 4407,
+   "download_url": "https://assets.mixkit.co/videos/4407/4407-720.mp4",
    "licence": "Mixkit License (free commercial use, no attribution required; do not redistribute as standalone stock pack)",
    "in_repo_file": null
   },
